@@ -10,7 +10,7 @@
       rel="stylesheet"
       href="./9.18 mouse events of DOM element/style.css"
     /> -->
-    <link rel="stylesheet" href="./9.22 Event bubbling of element/style.css">
+    <link rel="stylesheet" href="./9.22 Event bubbling of element/style.css" />
     <style>
       html {
         box-sizing: border-box;
@@ -217,11 +217,17 @@
     <button id="openBtn">Open Modal</button> -->
 
     <!--* Event bubbling in Javascript -->
-    <div class="box">
+    <!-- <div class="box">
       <span>
         <button>Click Me</button>
       </span>
-    </div>
+    </div> -->
+
+    <!--* Event delegation in Javascript -->
+    <ul id="task-list">
+      <li><button class="delete-btn">Delete</button> Buy Groceries</li>
+      <li><button class="delete-btn">Delete</button> Walk the Dog</li>
+    </ul>
 
     <script>
       document.addEventListener("DOMContentLoaded", () => {
@@ -246,7 +252,8 @@
         // title.textContent = "mouseOver and mouseOut method of DOM element";
         // title.textContent = "Window location object of Browser API";
         // title.textContent = "Inbuilt Dailog-Methods in Javascript";
-        title.textContent = "Event Bubbling in DOM elements";
+        // title.textContent = "Event Bubbling in DOM elements";
+        title.textContent = "Event delegation in DOM elements";
       });
     </script>
     <!-- <script src="./9.01 Introduction to DOM/program.js"></script> -->
@@ -349,6 +356,7 @@ function moveBox() {
     <!-- <script src="./9.19 Introduction to event listeners/program.js"></script> -->
     <!-- <script src="./9.20 Window location object/program.js"></script> -->
     <!-- <script src="./9.21 Popups in Javascript/program.js"></script> -->
-    <script src="./9.22 Event bubbling of element/program.js"></script>
+    <!-- <script src="./9.22 Event bubbling of element/program.js"></script> --> 
+     <script src="./9.23 Event delegation in DOM/program.js"></script>
   </body>
 </html>
