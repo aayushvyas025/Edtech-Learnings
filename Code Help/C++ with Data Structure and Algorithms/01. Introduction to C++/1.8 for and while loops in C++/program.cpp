@@ -90,6 +90,43 @@ int main()
         } 
 
         cout << number << endl; 
+      } 
+
+
+     /**
+      * ? while loop 
+      *  - while loop is used when we don't know iteration level and it's also entry controlled loop. 
+      * 
+      * ? Syntax  
+      *  
+      *  initialize looping_variable; 
+      * 
+      *  while(condition) { 
+      *    logic of while-loop 
+      * 
+      *    update looping_variable
+      *   }  
+      */
+     
+      /**
+       * ? Example of while-loop 
+       *  Print numbers from 1 to 20 with while-loop 
+       */
+
+       int num = 1; 
+       while(num <= 20) {
+        cout << num << endl; 
+        num++; 
+       }
+
+       /**
+        * Print number from 20 to 1 with while-loop 
+        */
+
+       int number = 20; 
+      while(number >= 1) {
+          cout << number << endl; 
+          number--;
       }
 
     return 0;
