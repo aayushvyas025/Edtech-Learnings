@@ -22,41 +22,75 @@ int main()
      *     }
      */
 
-    for (int numb = 1; numb <= 5; numb++)
-    {
-        cout << "Printing " << "Aayush Vyas " << numb << " times" << '\n';
-    }
+    // for (int numb = 1; numb <= 5; numb++)
+    // {
+    //     cout << "Printing " << "Aayush Vyas " << numb << " times" << '\n';
+    // }
 
     /**
-     * Print number from 1 to 20 with for-loop 
+     * Print number from 1 to 20 with for-loop
      */
-     cout << "Printing Numbers from 1 to 20" << endl; 
-     for(int numb = 0; numb <= 20; numb++) {
-        cout << numb << endl; 
-     }
+    //  cout << "Printing Numbers from 1 to 20" << endl;
+    //  for(int numb = 0; numb <= 20; numb++) {
+    //     cout << numb << endl;
+    //  }
 
-     /**
-      * ? Can we run for-loop without loop-variable, loop-condition and update-looping expression 
-      *  You can run a `for loop` without a loop variable, loop-condition or looping-update expression by leaving all three parts inside the loop  header empty - written as (;;) 
-      *  
-      *  In C Style language (such as c, c++, java, and javascript), every expression inside the loop header is optional. when omitted, the loop defaults to an infinite loops meaning you must manually stop inside using a `break` or `return` statement. 
-      * 
-      * ? Using Empty Header (;;) 
-      *  This approach moves the stopping logic into the body of the loop rather than relying on a counter variable.  
-      *  Let see example of empty header loop 
-      */
+    /**
+     * ? Can we run for-loop without loop-variable, loop-condition and update-looping expression
+     *  You can run a `for loop` without a loop variable, loop-condition or looping-update expression by leaving all three parts inside the loop  header empty - written as (;;)
+     *
+     *  In C Style language (such as c, c++, java, and javascript), every expression inside the loop header is optional. when omitted, the loop defaults to an infinite loops meaning you must manually stop inside using a `break` or `return` statement.
+     *
+     * ? Using Empty Header (;;)
+     *  This approach moves the stopping logic into the body of the loop rather than relying on a counter variable.
+     *  Let see example of empty header loop
+     */
 
     //   for(;;) {
-    //     bool loop_condition; 
-    //     cout << "Enter 1 for stop the loop or zero for not" << endl;  
+    //     bool loop_condition;
+    //     cout << "Enter 1 for stop the loop or zero for not" << endl;
     //     cin >> loop_condition;
-    //      cout << "loop is running" << endl; 
+    //      cout << "loop is running" << endl;
     //     if(loop_condition) {
-    //         cout << "loop terminated" << endl; 
-    //         break; 
+    //         cout << "loop terminated" << endl;
+    //         break;
     //     }
-    //   } 
+    //   }
 
-    
+    /**
+     * ? Break and continue keyword  
+     *  This two keywords are important to skip any iteration of loop or stop execution of loop 
+     *  
+     *  break statement: break statement stop the execution and exit out from loop and start execution after that. 
+     *  continue statement: continue statement skip or jumps specific iteration of loop 
+     * 
+     */ 
+
+     /**
+      * ? example of break statement: 
+      * 
+      */ 
+
+      for(int number = 1; number <= 10; number++) {
+        if(number == 8) {
+            // When iteration 8 will comes or match this situation we have to break this loop execution and start after this loop first line.
+            break; 
+        }
+
+        cout << number << endl; 
+      } 
+
+      /**
+       * ? example of continue statement:
+       */
+      for(int number = 1; number <=10; number++) {
+        if(number == 3 || number == 6 || number == 9) {
+            // When number = 3 || 6 || 9 than skip that iteration
+            continue;
+        } 
+
+        cout << number << endl; 
+      }
+
     return 0;
 }
