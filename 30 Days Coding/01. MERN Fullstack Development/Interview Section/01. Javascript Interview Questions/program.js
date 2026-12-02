@@ -86,21 +86,46 @@ document.addEventListener("DOMContentLoaded", () => {
   // checkEvenOdd(200);
 
   //? Q7. Create program which checks if the given year is a leap or not
-  function checkLeapYear(year) {
-    const lastTwoDigit = year % 100;
-    if (lastTwoDigit % 4 === 0) {
-      console.log(`${year} is Leap year`);
-    } else {
-      console.log(`${year} is not a Leap year`);
-    }
+  // function checkLeapYear(year) {
+  //   const lastTwoDigit = year % 100;
+  //   if (lastTwoDigit % 4 === 0) {
+  //     console.log(`${year} is Leap year`);
+  //   } else {
+  //     console.log(`${year} is not a Leap year`);
+  //   }
+  // }
+
+  // checkLeapYear(2000);
+  // checkLeapYear(2024);
+  // checkLeapYear(2030);
+  // checkLeapYear(2018);
+  // checkLeapYear(3012);
+  // checkLeapYear(2036);
+
+  //? Q8. Find the sum of all elements in an array
+
+  function totalSum(arr) {
+    const sum = arr.reduce((accumulator, value) => accumulator + value, 0);
+    console.log(sum);
   }
 
-  checkLeapYear(2012);
-  checkLeapYear(2024);
-  checkLeapYear(2030);
-  checkLeapYear(2018);
-  checkLeapYear(3012);
-  checkLeapYear(2036);
+  totalSum([20, 45, 55, 66, 100, 220, 240, 300]);
+  /**
+   * Output: 1046
+   */
 
-  //? Q8. 
+  /**
+   * Sum with loop
+   */
+  function findArrSum(arr) {
+    let sum = 0;
+
+    for (let idx = 0; idx < arr.length; idx++) {
+      sum += arr[idx];
+    }
+
+    console.log(sum);
+  }
+
+  findArrSum([10, 20, 30, 40, 60, 80]);
 });
