@@ -56,7 +56,8 @@ p {
   display: flex;
   justify-content: space-evenly;
   gap: 2rem;
-}
+} 
+
 
 .display-div div {
   width: 600px;
@@ -71,6 +72,4 @@ p {
 
 #specific-key {
   background-color: rgb(218, 145, 8);
-} 
-
-
+}
