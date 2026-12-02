@@ -104,12 +104,12 @@ document.addEventListener("DOMContentLoaded", () => {
 
   //? Q8. Find the sum of all elements in an array
 
-  function totalSum(arr) {
-    const sum = arr.reduce((accumulator, value) => accumulator + value, 0);
-    console.log(sum);
-  }
+  // function totalSum(arr) {
+  //   const sum = arr.reduce((accumulator, value) => accumulator + value, 0);
+  //   console.log(sum);
+  // }
 
-  totalSum([20, 45, 55, 66, 100, 220, 240, 300]);
+  // totalSum([20, 45, 55, 66, 100, 220, 240, 300]);
   /**
    * Output: 1046
    */
@@ -117,15 +117,34 @@ document.addEventListener("DOMContentLoaded", () => {
   /**
    * Sum with loop
    */
-  function findArrSum(arr) {
-    let sum = 0;
+  // function findArrSum(arr) {
+  //   let sum = 0;
 
-    for (let idx = 0; idx < arr.length; idx++) {
-      sum += arr[idx];
-    }
+  //   for (let idx = 0; idx < arr.length; idx++) {
+  //     sum += arr[idx];
+  //   }
 
-    console.log(sum);
+  //   console.log(sum);
+  // }
+
+  // findArrSum([10, 20, 30, 40, 60, 80]);
+
+  //? Q9. Create an Object representing a car with properties like make, model and year. Add a method to the car object to start the engine.
+  function Car(make, model, year) {
+    this.make = make;
+    this.model = model;
+    this.year = year;
+
+    this.startEngine = () => `Engine Started Wroooom !!!!`;
   }
 
-  findArrSum([10, 20, 30, 40, 60, 80]);
+  Car.prototype.carName = function () {
+    return this.make;
+  };
+  const carOne = new Car("toyota", "XLV", 2012);
+  console.log(carOne);
+  const engine = carOne.startEngine();
+  console.log(engine);
+  const carName = carOne.carName();
+  console.log(carName);
 });
