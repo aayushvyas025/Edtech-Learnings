@@ -1,13 +1,25 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Keylogger Project</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
     <h1>Key Logger</h1>
+    <p>This key logger will detect user interaction with Keyboard</p>
+
+    <div class="action-btn">
+      <button id="start-btn">Start Logging Keypress</button>
+
+      <button id="end-btn">Stop Logging Keypress</button>
+    </div>
+
+    <div class="display-div">
+      <div id="specific-key"></div>
+      <div id="general-event"></div>
+    </div>
     <script src="program.js"></script>
-</body>
+  </body>
 </html>

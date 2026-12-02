@@ -1,0 +1,76 @@
+html {
+  box-sizing: border-box;
+}
+
+*,
+*::after,
+*::before {
+  padding: 0;
+  margin: 0;
+  box-sizing: inherit;
+}
+
+body {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+h1 {
+  width: fit-content;
+  padding: 5px;
+  border: 2px solid;
+}
+
+p {
+  font-size: 1.2rem;
+  margin: 1rem;
+}
+
+.action-btn {
+  padding: 5px;
+  width: 600px;
+  margin-top: 2rem;
+  display: flex;
+  justify-content: space-between;
+}
+
+.action-btn button {
+  width: 40%;
+  padding: 10px;
+  font-size: 1rem;
+  background-color: rgb(123, 119, 119);
+  color: white;
+  cursor: pointer;
+  outline: none;
+  border: none;
+  border-radius: 5px;
+}
+
+.display-div {
+  margin-top: 3rem;
+  width: 100%;
+  display: flex;
+  justify-content: space-evenly;
+  gap: 2rem;
+}
+
+.display-div div {
+  width: 600px;
+  height: 80px;
+  padding: 1rem;
+  font-size: 1.5rem;
+  text-align: center;
+  color: white;
+  background-color: rgb(123, 119, 119);
+  border-radius: 10px;
+}
+
+#specific-key {
+  background-color: rgb(218, 145, 8);
+} 
+
+
