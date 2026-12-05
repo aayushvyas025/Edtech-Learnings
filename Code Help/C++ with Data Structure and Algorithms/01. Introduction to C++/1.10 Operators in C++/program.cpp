@@ -67,76 +67,164 @@ int main()
     cout << "value of a after postfix increment operator " << a++ << endl;
     cout << "Value of a " << a << endl;
 
-   /**
-    * ? 3.2 decrement operator 
-    *   - decrement operator decrease value by 1 
-    *   - this decrement are also of two type  
-    *  
-    * ? prefix decrement operator: In prefix operand value first decrease than evaluate the result or value.
-    * ? postfix decrement operator: In postfix operand value first evaluate than decrease by 1. 
-    */
-
     /**
-     * Example of decrement operator 
+     * ? 3.2 decrement operator
+     *   - decrement operator decrease value by 1
+     *   - this decrement are also of two type
+     *
+     * ? prefix decrement operator: In prefix operand value first decrease than evaluate the result or value.
+     * ? postfix decrement operator: In postfix operand value first evaluate than decrease by 1.
      */
-    // prefix decrement operator 
-    --a; 
-    cout << "value of a after postfix decrement operator " << a << endl; 
-    // postfix decrement operator 
-    cout << "Value of a after postfix decrement operator " << a-- << endl; 
-    cout << "Value of a " << a << endl;  
 
     /**
-     * ? Binary Operators 
-     *  - When we perform operation on two operands than it's known as binary operators 
-     *  - Let explore and understand different type of binary operators with examples 
-     */ 
+     * Example of decrement operator
+     */
+    // prefix decrement operator
+    --a;
+    cout << "value of a after postfix decrement operator " << a << endl;
+    // postfix decrement operator
+    cout << "Value of a after postfix decrement operator " << a-- << endl;
+    cout << "Value of a " << a << endl;
 
-     /**
-      * ? Arithmetic Operators  
-      * When we have to perform mathematical operation on operands than we use arithmetic operators. 
-      *  
-      * Let understand different type of arithmetic operator with examples  
-      */
-      int numOne = 50; 
-      int numTwo = 25; 
+    /**
+     * ? Binary Operators
+     *  - When we perform operation on two operands than it's known as binary operators
+     *  - Let explore and understand different type of binary operators with examples
+     */
 
-      // addition operator  `+`
-      int addition_result = numOne + numTwo; 
-      cout << addition_result << endl;  // Output: 75 
+    /**
+     * ? Arithmetic Operators
+     * When we have to perform mathematical operation on operands than we use arithmetic operators.
+     *
+     * Let understand different type of arithmetic operator with examples
+     */
+    int numOne = 50;
+    int numTwo = 25;
+    int numThree = 25;
 
-      // subtraction operator `-`
-      int subtraction_result = numOne - numTwo; 
-      cout << subtraction_result << endl; // Output: 25 
+    // addition operator  `+`
+    int addition_result = numOne + numTwo;
+    cout << addition_result << endl; // Output: 75
 
-      // multiplication operator `*` 
-      int multiplication_result = numOne * numTwo; 
-      cout << multiplication_result << endl; // Output: 1250 
+    // subtraction operator `-`
+    int subtraction_result = numOne - numTwo;
+    cout << subtraction_result << endl; // Output: 25
 
-      // Division operator `/` 
-      //! division operator returns quotient 
-      int division_result = numOne / numTwo; 
-      cout << division_result << endl; // Output: 2   
-    
-     // Modulus operator `%` 
-     int modulus_result = numOne % numTwo; 
-     cout << modulus_result << endl; // Output: 0  
+    // multiplication operator `*`
+    int multiplication_result = numOne * numTwo;
+    cout << multiplication_result << endl; // Output: 1250
 
-     /**
-      * ? Case - Typecasting in arithmetic operator 
-      *    
-      */
-     cout << (5/2) << endl;  // Output: here we get 2 instead 2.5 
-     cout << (7/2) << endl; // Output: here we get  3 instead 3.5 
-     /**
-      * So here our decimal part is trimmed off and get original result so instead of integer we have to use float value 
-      * ? So here we have to do type-casting  which means when we convert one datatype to another datatype 
-      *  for example  int/int --> int , float/int --> float and double/int --> double 
-      */
+    // Division operator `/`
+    //! division operator returns quotient
+    int division_result = numOne / numTwo;
+    cout << division_result << endl; // Output: 2
 
-      cout << (5.0/2) << endl; // Output: 2.5 
-     cout << (7.0/2) << endl; // Output: 7.5 
+    // Modulus operator `%`
+    int modulus_result = numOne % numTwo;
+    cout << modulus_result << endl; // Output: 0
 
-     
+    /**
+     * ? Case - Typecasting in arithmetic operator
+     *
+     */
+    cout << (5 / 2) << endl; // Output: here we get 2 instead 2.5
+    cout << (7 / 2) << endl; // Output: here we get  3 instead 3.5
+    /**
+     * So here our decimal part is trimmed off and get original result so instead of integer we have to use float value
+     * ? So here we have to do type-casting  which means when we convert one datatype to another datatype
+     *  for example  int/int --> int , float/int --> float and double/int --> double
+     */
+
+    cout << (5.0 / 2) << endl; // Output: 2.5
+    cout << (7.0 / 2) << endl; // Output: 7.5
+
+    /**
+     * ? Relational Operators
+     *  - Relational operators compare two operands on the basis of greater, smaller, equal or un-equality and it return always boolean value
+     *   - Let understand different type of relational operator with practical examples
+     */
+
+    /**
+     * ? greater than relational operator '>'
+     *  To compare greater than between two operands  and it return boolean value
+     */
+    bool greaterThanResult = numOne > numTwo;
+    cout << "Greater than Result: " << greaterThanResult << endl; // Output: 1 as true
+
+    greaterThanResult = numTwo > numOne;
+    cout << "Greater than Result: " << greaterThanResult << endl; // Output: 0 as false
+
+    /**
+     * ? greater than equal operator '>='
+     *  - This operator checks two condition:
+     *   -- greater than between two operands
+     *   -- operands are equal or not
+     *  - this operator also return boolean value.
+     */
+
+    bool greaterThanEqualResult = numOne >= numTwo;                          // 50 >= 25
+    cout << "Greater-than Equal Result: " << greaterThanEqualResult << endl; // Output: 1 as true
+
+    greaterThanEqualResult = numTwo >= numOne;                               // 25 >= 50
+    cout << "Greater-than Equal Result: " << greaterThanEqualResult << endl; // Output: 0 as false
+
+    greaterThanEqualResult = numTwo >= numThree;                             // 25 == 25
+    cout << "Greater-than Equal Result: " << greaterThanEqualResult << endl; // Output: 1 as true
+
+    /**
+     * ? Smaller than Operator '<'
+     *  - To compare smaller than between two operands
+     *  - This operator also return boolean value.
+     */
+
+    bool smallerThanResult = numOne < numTwo;                     // 50 < 25
+    cout << "Smaller Than Result: " << smallerThanResult << endl; // Output: 0 as false
+
+    smallerThanResult = numTwo < numOne;
+    cout << "Smaller Than Result: " << smallerThanResult << endl; // Output: 1 as false
+
+    /**
+     * ? Smaller Than Equal Operator '<='
+     *  - Similar like greater than equal operator it also checks two condition.
+     *    -- Checks smaller than between two operands.
+     *    -- Checks if the two operands are equal to each other.
+     *  - This operator also return boolean result
+     */
+
+    bool smallerThanEqualResult = numOne <= numTwo;                          // 50 <= 25
+    cout << "Smaller-than Equal Result: " << smallerThanEqualResult << endl; // Output: 0 as false
+
+    smallerThanEqualResult = numTwo <= numOne;                               // 25 <= 50
+    cout << "Smaller-than Equal Result: " << smallerThanEqualResult << endl; // Output: 1 as true
+
+    smallerThanEqualResult = numTwo <= numThree;                             // 25 == 25
+    cout << "Smaller-than Equal Result: " << smallerThanEqualResult << endl; // Output: 1 as true
+
+    /**
+     * ? Equality Operator '=='
+     *  - Equality operator checks if the two operands are equal to each-other or not.
+     *  - Equality operator also return boolean value.
+     */
+
+    bool equalityResult = numOne == numTwo;                // 50 == 25
+    cout << "Equality result: " << equalityResult << endl; // Output: 0 as false
+
+    equalityResult = numTwo == numThree;                   // 25 == 25
+    cout << "Equality result: " << equalityResult << endl; // Output: 1 as true
+
+    /**
+     * ? In-equality operator "!="
+     *  - In-equality operator checks if the two operands are not equal to each-other or not.
+     *  - Inequality operator return boolean value.
+     */
+    bool inequalityResult = numOne != numTwo;                   // 50 != 25
+    cout << "In-equality result: " << inequalityResult << endl; // Output: 1 as true
+
+    inequalityResult = numTwo != numOne;                        // 25 != 50
+    cout << "In-equality result: " << inequalityResult << endl; // Output: 1 as true
+
+    inequalityResult = numTwo != numThree;                      // 25 != 25
+    cout << "In-equality result: " << inequalityResult << endl; // Output: 0 as false
+
     return 0;
 }
