@@ -90,7 +90,53 @@ int main()
      * ? Binary Operators 
      *  - When we perform operation on two operands than it's known as binary operators 
      *  - Let explore and understand different type of binary operators with examples 
-     */
+     */ 
 
+     /**
+      * ? Arithmetic Operators  
+      * When we have to perform mathematical operation on operands than we use arithmetic operators. 
+      *  
+      * Let understand different type of arithmetic operator with examples  
+      */
+      int numOne = 50; 
+      int numTwo = 25; 
+
+      // addition operator  `+`
+      int addition_result = numOne + numTwo; 
+      cout << addition_result << endl;  // Output: 75 
+
+      // subtraction operator `-`
+      int subtraction_result = numOne - numTwo; 
+      cout << subtraction_result << endl; // Output: 25 
+
+      // multiplication operator `*` 
+      int multiplication_result = numOne * numTwo; 
+      cout << multiplication_result << endl; // Output: 1250 
+
+      // Division operator `/` 
+      //! division operator returns quotient 
+      int division_result = numOne / numTwo; 
+      cout << division_result << endl; // Output: 2   
+    
+     // Modulus operator `%` 
+     int modulus_result = numOne % numTwo; 
+     cout << modulus_result << endl; // Output: 0  
+
+     /**
+      * ? Case - Typecasting in arithmetic operator 
+      *    
+      */
+     cout << (5/2) << endl;  // Output: here we get 2 instead 2.5 
+     cout << (7/2) << endl; // Output: here we get  3 instead 3.5 
+     /**
+      * So here our decimal part is trimmed off and get original result so instead of integer we have to use float value 
+      * ? So here we have to do type-casting  which means when we convert one datatype to another datatype 
+      *  for example  int/int --> int , float/int --> float and double/int --> double 
+      */
+
+      cout << (5.0/2) << endl; // Output: 2.5 
+     cout << (7.0/2) << endl; // Output: 7.5 
+
+     
     return 0;
 }
