@@ -84,7 +84,13 @@ int main()
     cout << "value of a after postfix decrement operator " << a << endl; 
     // postfix decrement operator 
     cout << "Value of a after postfix decrement operator " << a-- << endl; 
-    cout << "Value of a " << a << endl; 
+    cout << "Value of a " << a << endl;  
+
+    /**
+     * ? Binary Operators 
+     *  - When we perform operation on two operands than it's known as binary operators 
+     *  - Let explore and understand different type of binary operators with examples 
+     */
 
     return 0;
 }
