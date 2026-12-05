@@ -225,6 +225,18 @@ int main()
 
     inequalityResult = numTwo != numThree;                      // 25 != 25
     cout << "In-equality result: " << inequalityResult << endl; // Output: 0 as false
+    
+    /**
+     * ? Logical Operators 
+     *  - Logical operators are used to create logics for logical flow statement mainly. 
+     * - This operators also return boolean value. 
+     *  - Logical operators mainly of three  type 
+     *    -- AND Operator (&&) 
+     *    -- OR Operator (||) 
+     *    -- NOT Operator (!) 
+     *   
+     */ 
+
 
     return 0;
 }
