@@ -130,21 +130,29 @@ document.addEventListener("DOMContentLoaded", () => {
   // findArrSum([10, 20, 30, 40, 60, 80]);
 
   //? Q9. Create an Object representing a car with properties like make, model and year. Add a method to the car object to start the engine.
-  function Car(make, model, year) {
-    this.make = make;
-    this.model = model;
-    this.year = year;
+  // function Car(make, model, year) {
+  //   this.make = make;
+  //   this.model = model;
+  //   this.year = year;
 
-    this.startEngine = () => `Engine Started Wroooom !!!!`;
-  }
+  //   this.startEngine = () => `Engine Started Wroooom !!!!`;
+  // }
 
-  Car.prototype.carName = function () {
-    return this.make;
-  };
-  const carOne = new Car("toyota", "XLV", 2012);
-  console.log(carOne);
-  const engine = carOne.startEngine();
-  console.log(engine);
-  const carName = carOne.carName();
-  console.log(carName);
+  // Car.prototype.carName = function () {
+  //   return this.make;
+  // };
+  // const carOne = new Car("toyota", "XLV", 2012);
+  // console.log(carOne);
+  // const engine = carOne.startEngine();
+  // console.log(engine);
+  // const carName = carOne.carName();
+  // console.log(carName);
+
+  //? Q 10. Change the text of a paragraph on a webpage using Javascript
+  // function manipulateParagraph(text) {
+  //   const para = document.getElementById("q-10");
+  //   para.textContent = `${text}`;
+  // }
+
+  // manipulateParagraph("This paragraph is manipulate through Javascript");
 });
