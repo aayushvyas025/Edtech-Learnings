@@ -159,5 +159,11 @@ document.addEventListener("DOMContentLoaded", () => {
   //? Q 11. Create a button dynamically and add into web-page 
   // const button = document.createElement('button'); 
   // button.textContent = "Click Me"
-  // document.querySelector('body').appendChild(button); 
+  // document.querySelector('body').appendChild(button);  
+
+  //? Q 12. Add a click event listener to a button that displays an alert when clicked. 
+  // const button = document.getElementById('btn'); 
+  // button.addEventListener('click', function() {
+  //   alert('You click button')
+  // })
 });
