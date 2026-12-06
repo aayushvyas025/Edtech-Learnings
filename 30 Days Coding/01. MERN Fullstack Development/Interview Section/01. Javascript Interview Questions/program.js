@@ -168,23 +168,31 @@ document.addEventListener("DOMContentLoaded", () => {
   // })
 
   //? Q 13. Write a function that calculates the factorial of the number
-  function factorial(num) {
-    let facResult = 1;
-    if (num === 1 || num === 0) {
-      return 1;
-    }
-    
-    for (let i = 1; i <= num; i++) {
-      facResult *= i;
-    }
+  // function factorial(num) {
+  //   let facResult = 1;
+  //   if (num === 1 || num === 0) {
+  //     return 1;
+  //   }
 
-    return facResult;
+  //   for (let i = 1; i <= num; i++) {
+  //     facResult *= i;
+  //   }
+
+  //   return facResult;
+  // }
+
+  // const outputOne = factorial(3);
+  // console.log(outputOne);
+  // const outputTwo = factorial(1);
+  // console.log(outputTwo);
+  // const outputThree = factorial(5);
+  // console.log(outputThree);
+
+  //? Q 14. Create a function that generates a random number between a given range
+  function generateRandomNum(min, max) {
+    const randomNum = Math.floor(Math.random() * (max- min + 1) + min);
+    console.log(randomNum);
   }
 
-  const outputOne = factorial(3);
-  console.log(outputOne);
-  const outputTwo = factorial(1);
-  console.log(outputTwo);
-  const outputThree = factorial(5);
-  console.log(outputThree);
+  generateRandomNum(6, 12);
 });
