@@ -154,16 +154,37 @@ document.addEventListener("DOMContentLoaded", () => {
   //   para.textContent = `${text}`;
   // }
 
-  // manipulateParagraph("This paragraph is manipulate through Javascript"); 
+  // manipulateParagraph("This paragraph is manipulate through Javascript");
 
-  //? Q 11. Create a button dynamically and add into web-page 
-  // const button = document.createElement('button'); 
+  //? Q 11. Create a button dynamically and add into web-page
+  // const button = document.createElement('button');
   // button.textContent = "Click Me"
-  // document.querySelector('body').appendChild(button);  
+  // document.querySelector('body').appendChild(button);
 
-  //? Q 12. Add a click event listener to a button that displays an alert when clicked. 
-  // const button = document.getElementById('btn'); 
+  //? Q 12. Add a click event listener to a button that displays an alert when clicked.
+  // const button = document.getElementById('btn');
   // button.addEventListener('click', function() {
   //   alert('You click button')
   // })
+
+  //? Q 13. Write a function that calculates the factorial of the number
+  function factorial(num) {
+    let facResult = 1;
+    if (num === 1 || num === 0) {
+      return 1;
+    }
+    
+    for (let i = 1; i <= num; i++) {
+      facResult *= i;
+    }
+
+    return facResult;
+  }
+
+  const outputOne = factorial(3);
+  console.log(outputOne);
+  const outputTwo = factorial(1);
+  console.log(outputTwo);
+  const outputThree = factorial(5);
+  console.log(outputThree);
 });
