@@ -154,5 +154,10 @@ document.addEventListener("DOMContentLoaded", () => {
   //   para.textContent = `${text}`;
   // }
 
-  // manipulateParagraph("This paragraph is manipulate through Javascript");
+  // manipulateParagraph("This paragraph is manipulate through Javascript"); 
+
+  //? Q 11. Create a button dynamically and add into web-page 
+  // const button = document.createElement('button'); 
+  // button.textContent = "Click Me"
+  // document.querySelector('body').appendChild(button); 
 });
