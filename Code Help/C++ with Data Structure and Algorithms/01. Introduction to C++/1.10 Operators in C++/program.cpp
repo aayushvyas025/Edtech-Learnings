@@ -225,18 +225,80 @@ int main()
 
     inequalityResult = numTwo != numThree;                      // 25 != 25
     cout << "In-equality result: " << inequalityResult << endl; // Output: 0 as false
-    
+
     /**
-     * ? Logical Operators 
-     *  - Logical operators are used to create logics for logical flow statement mainly. 
-     * - This operators also return boolean value. 
-     *  - Logical operators mainly of three  type 
-     *    -- AND Operator (&&) 
-     *    -- OR Operator (||) 
-     *    -- NOT Operator (!) 
-     *   
-     */ 
+     * ? Logical Operators
+     *  - Logical operators are used to create logics for logical flow statement mainly.
+     * - This operators also return boolean value.
+     *  - Logical operators mainly of three  type
+     *    -- AND Operator (&&)
+     *    -- OR Operator (||)
+     *    -- NOT Operator (!)
+     *
+     */
 
+    /**
+     * ? AND Operator (&&)
+     * - In AND operator all the given conditions should be true than only it returns true result otherwise return false result
+     * - AND Operator valid all conditions and if all condition was true than it return true result.
+     * Let understand AND Operator with example:
+     */
 
+    bool conditionOne = 25 > 50; // here this condition fail
+    bool conditionTwo = 50 > 25;
+    bool conditionThree = 20 == 20;
+
+    bool andOperatorResult = conditionOne && conditionTwo && conditionThree;
+    cout << andOperatorResult << endl; // Output: 0 as false
+
+    // let update condition one
+    conditionOne = 25 < 50;
+
+    andOperatorResult = conditionOne && conditionTwo && conditionThree;
+
+    cout << andOperatorResult << endl; // Output: 1 as true
+
+    /**
+     * To understand AND Operator we consider as AND Truth table:
+     */
+    cout << "Case 1: 1 && 0 Ouput:" << (1 && 0) << endl;
+    cout << "Case 2: 0 && 1 Ouput:" << (0 && 1) << endl;
+    cout << "Case 3: 1 && 1 Ouput:" << (1 && 1) << endl;
+    cout << "Case 4: 0 && 0 Ouput:" << (0 && 0) << endl;
+
+    /**
+     * ? OR Operator (||)
+     * - OR Operator checks first true condition among all conditions than returns true result or if all conditions are failed than it returns false result.
+     * - This OR Operator returns the first true condition than don't checks other condition which known as Short-Circuit.
+     *
+     * Let understand OR Operator with example
+     */
+
+    bool orOperatorResult = conditionOne || conditionTwo || conditionThree;
+    cout << orOperatorResult << endl; // Output: 1 as true
+
+    /**
+     * To understand OR Operator we consider as OR Truth table:
+     */
+    cout << "Case 1: 1 || 0 Output " << (1 || 0) << endl;
+    cout << "Case 2: 0 || 1 Output " << (0 || 1) << endl;
+    cout << "Case 3: 0 || 0 Output " << (0 || 0) << endl;
+    cout << "Case 4: 1 || 1 Output " << (1 || 1) << endl;
+
+    /**
+     * ? NOT Operator !
+     *  - Not operator just return the reverse boolean value of given condition and vice-versa
+     * Let understand with example NOT Operator
+     */
+
+    cout << !conditionOne << endl;    // Output: 0 as false
+    cout << !(!conditionTwo) << endl; // Output: 1 as true
+
+    /**
+     * To understand NOT Operator we consider as NOT truth table:
+     */
+    cout << "Case 1: !1 Output: " << !1 << endl;
+    cout << "Case 2: !0 Output: " << !0 << endl;
+    
     return 0;
 }
