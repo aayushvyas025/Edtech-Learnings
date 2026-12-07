@@ -299,6 +299,211 @@ int main()
      */
     cout << "Case 1: !1 Output: " << !1 << endl;
     cout << "Case 2: !0 Output: " << !0 << endl;
+
+    /**
+     * ? Bitwise Operator
+     * - Bitwise operators work directly on the individual 0 and 1 bits of integer values instead of treating the whole number as a single unit.
+     * - We have different type of bitwise operators let's explore them with example:
+     */
+    int numberOne = 5;  // Binary conversion: 101
+    int numberTwo = 10; // Binary conversion:1010
+    /**
+     * ? Bitwise AND operator
+     *  - This bitwise AND Operator works similar as AND Truth Table
+     *
+     * Let understand Bitwise operator with example:
+     */
+
+    int bitwiseAndResult = numberOne & numberTwo;
+    /**
+     * ? Behind the scene how this AND Operator works &
+     *    5 :  0  1  0  1
+     *   10 :  1 0  1  0
+     *  &   :_____________
+     *         0  0  0  0
+     */
+    cout << "Bitwise AND Result: " << bitwiseAndResult << endl; // Output is 0
+
+    // Example 2:
+    int numberThree = 9;
+    int numberFour = 8;
+
+    bitwiseAndResult = numberThree & numberFour;
+    /**
+     * ? Behind the scene how this AND Operator works
+     *   9: 1 0 0 1
+     *   8: 1 0 0 0
+     *   &:___________
+     *      1 0 0 0
+     */
+    cout << "Bitwise AND Result: " << bitwiseAndResult << endl; // Output: 8
+    /**
+     * To understand bITWISE AND Operator we consider AND Truth table:
+     */
+    cout << "Case 1: 1 && 0 Ouput:" << (1 && 0) << endl;
+    cout << "Case 2: 0 && 1 Ouput:" << (0 && 1) << endl;
+    cout << "Case 3: 1 && 1 Ouput:" << (1 && 1) << endl;
+    cout << "Case 4: 0 && 0 Ouput:" << (0 && 0) << endl;
+
+    /**
+     * ? Bitwise OR Operator (|)
+     *  Bitwise OR Operator works same as OR Truth Table
+     *  Let understand with example
+     *
+     */
+
+    int orBitwiseResult = numberOne | numberTwo;
+    /**
+     * ? Behind the scene how OR operator works:
+     * 5  :  0  1  0  1
+     * 10 :  1 0  1  0
+     * | :_____________
+     *      1 1  1  1
+     */
+    cout << "OR Bitwise Result: " << orBitwiseResult << endl; // Output: 15
+
+    // Example two
+    orBitwiseResult = numberThree | numberFour;
+    /**
+     * ? Behind the scene how this OR Operator works
+     *   9: 1 0 0 1
+     *   8: 1 0 0 0
+     *   |:___________
+     *      1 0 0 1
+     *
+     */
+
+    cout << "OR Bitwise Result: " << orBitwiseResult << endl; // Output: 9
+
+    /**
+     * ? Not Bitwise Operator ~
+     *   Not Bitwise operator works same as Not truth table it's flip bit's value like 1 to 0 & 0 to 1
+     *   For Not bitwise operator symbol is tilde `~` to represent
+     */
+    cout << "Not Bitwise Result: " << (~5) << endl;
+    /**
+     * Behind the scene how bitwise NOT Operator works
+     *  5: 00000000 00000000 00000000 00000101
+     *  ~:______________________________________
+     *     11111111 11111111 11111111 11111010
+     */
+
+    /**
+     * ? Left Shift Bitwise Operator `<<`
+     * -  Left shift bitwise operator shift integer value bit in left-position.
+     * - After the shifting left bits the vacant place fill with 0.
+     */
+    int number = 5;
+    // using left-shift operator by 2
+    int leftShiftOpOutput = number << 2;
+    /**
+     * ? Behind the scene how left shift bitwise operator:
+     *  00000000 0000000 00000000 0000101 << 2
+     *  Final result: 00000000 00000000 00010100
+     */
+    cout << leftShiftOpOutput << endl; // Output: 20
+
+    // Example Two:
+    leftShiftOpOutput = number << 1;
+    /**
+     * ? Behind the scene how left shift bitwise operator:
+     *  00000000 00000000 00000000 00000101 << 1
+     *  Final result: 00000000 00000000 0000000 00001010
+     */
+    cout << leftShiftOpOutput << endl; // Output: 10
+
+    // Example Three:
+    leftShiftOpOutput = number << 4;
+    /**
+     * ? Behind the scene how left bitwise operator:
+     * 00000000 00000000 00000000 00000101 << 4
+     * Final result: 00000000 00000000 00000000 01010000
+     */
+    cout << leftShiftOpOutput << endl; // Output:80
+
+    /**
+     * ! Not: For understand how left Shift Operator it's multiple with the power of 2
+     *   5 X 1^2 = 10
+     *   5 x 2^2 = 20
+     *   5 X 2^4 = 80
+     */
+
+    /**
+     * ? Right-shift Bitwise Operator
+     *  - Right shift bitwise operator shifts bits in right position
+     *  - After shifting the bits in right those bits drop or discards from memory
+     *
+     *  Let understand right-shift bitwise operator with example
+     */
+
+    int rightShiftOpResult = number >> 1;
+    /**
+     * ? Behind the Scene how right shift operator:
+     *  5: 00000000 00000000 0000000 00000101  >> 1
+     *  Result: 00000000 00000000 00000000 00000010
+     */
+    cout << rightShiftOpResult << endl; // Output: 2
+
+    // Example Two:
+    rightShiftOpResult = number >> 2; 
+    /**
+     * ? Behind the Scene how right shift operator:
+     *  5: 00000000 00000000 00000000 0000000101 >> 2
+     * Result: 00000000 00000000 00000000 00000001
+     */
     
+    cout << rightShiftOpResult << endl; // Output: 1
+
+    /**
+     * !  Not: For understand how Right Shift Operator it's not accurate but divide by number * power by 2 
+     */
+
+     /**
+      * ?  XOR Bitwise operator or Exclusive OR Operator `^` 
+      * - The bitwise XOR (exclusive OR) operator (^) compares two numbers bit by bit and returns 1 where the bits are different and 0 where they are the same.  
+      *  - Bitwise XOR operators work same as XOR Truth Table 
+      * 
+      * Let understand bitwise XOR Operator with example 
+      */ 
+     
+      // Example One: XOR Apply on same int values 
+
+      cout << (5 ^ 5)  << endl;  // Output: 0  because both side binary value is same 
+      /**
+       * ? Behind the scene how XOR Bitwise works 
+       *  5: 1 0 1 
+       *  5: 1 0 1 
+       *  ^:________  
+       *     0 0 0     
+       */
+
+       // Example Two: XOR Apply on different int values 
+       cout << (numberOne ^ numberTwo) << endl; // Output: 15 
+       /**
+        * ? Behind the scene how XOR Bitwise works 
+        *  5: 0 1 0 1 
+        * 10: 1 0 1 0 
+        * ^:__________  
+        *     1 1 1 1       
+        */
+
+    /**
+     * ? Truth Table of XOR 
+     *   Case 1:  1 ^ 0 = 1 
+     *   Case 2:  0 ^ 1 = 1 
+     *   Case 3:  1 ^ 1 = 0 
+     *   Case 4:  0 ^ 0 = 0 
+     */
+      
+     /**
+      * ? Assignment 
+      *   - Bitwise operator works on which datatype ? 
+      *   - We can use modulus operator on Float 
+      *   - Understand conversion of: 
+      *      -- decimal to binary 
+      *      -- binary to decimal  
+      *   - Type-casting in C++ 
+      */
+
     return 0;
 }
