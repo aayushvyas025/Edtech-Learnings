@@ -265,4 +265,20 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // const result = twiceEleOfArr([1, 3, 4, 5, 20]);
   // console.log(result)
+
+  //? Q 19. Find the Largest element in an array using reduce() method
+  // function findLargestELement(arr) {
+  //   if (!arr) return;
+    // Approach one
+    // return arr.reduce((currentEle, ele) => {
+    //   if (currentEle > ele) return currentEle;
+    //   return ele;
+    // });
+
+    // Approach two
+    // return arr.reduce((currentEle, ele) => Math.max(currentEle, ele));
+  // }
+
+  // console.log(findLargestELement([2, 10, 44, 25]));
+  // console.log(findLargestELement([15, 8, 32, 4, 50, 21]));
 });
