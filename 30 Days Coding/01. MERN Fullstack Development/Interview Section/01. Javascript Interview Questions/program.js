@@ -189,10 +189,19 @@ document.addEventListener("DOMContentLoaded", () => {
   // console.log(outputThree);
 
   //? Q 14. Create a function that generates a random number between a given range
-  function generateRandomNum(min, max) {
-    const randomNum = Math.floor(Math.random() * (max- min + 1) + min);
-    console.log(randomNum);
-  }
+  // function generateRandomNum(min, max) {
+  //   const randomNum = Math.floor(Math.random() * (max- min + 1) + min);
+  //   console.log(randomNum);
+  // }
 
-  generateRandomNum(6, 12);
+  // generateRandomNum(6, 12); 
+
+  //? Q 15. Write a function that takes an array of numbers and return a new array with only the even numbers 
+  // function generateEvenNumber(arr=[]) {
+  //  const filteredEvenNum = arr.filter((num) => num % 2 === 0); 
+  //  return filteredEvenNum; 
+  // }
+
+  // const evenNumbers = generateEvenNumber([2, 5, 8, 9, 10, 11, 14, 29, 28]); 
+  // console.log(evenNumbers); 
 });
