@@ -256,4 +256,13 @@ document.addEventListener("DOMContentLoaded", () => {
   // }
 
   // console.log(reverseOddLengthStr("Aayush Vyas"));
+
+  //? Q 18. Use map() method to double all the elements of an array
+  // function twiceEleOfArr(arr = []) {
+  //   if (!arr) return;
+  //   return arr.map((ele) => ele * 2);
+  // }
+
+  // const result = twiceEleOfArr([1, 3, 4, 5, 20]);
+  // console.log(result)
 });
