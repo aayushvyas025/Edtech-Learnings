@@ -371,22 +371,43 @@ document.addEventListener("DOMContentLoaded", () => {
   // nthFibonacci(10);
 
   // function recursiveNthFibonacci(n, first, second) {
-  //   if(n <= 0) return; 
+  //   if(n <= 0) return;
   //   console.log(first)
   //   recursiveNthFibonacci(n - 1, second, first + second);
   // }
-  // recursiveNthFibonacci(10, 1, 2) 
+  // recursiveNthFibonacci(10, 1, 2)
 
-  //? Q 25. Create a counter functions using closures that increments and return the count on each call 
+  //? Q 25. Create a counter functions using closures that increments and return the count on each call
 
-  // function count(num) { 
-  //   return () => console.log(++num); 
+  // function count(num) {
+  //   return () => console.log(++num);
   // }
-  
-  // const counter = count(0); 
+
+  // const counter = count(0);
   // for(let i = 1;  i <=100; i++) {
   //   counter();
   // }
 
-});
+  //? Q 26. Implement a private variable using closures.
+  // function counter(num) {
+  //   return {
+  //     increment: () => ++num,
+  //     decrement: () => --num,
+  //     fetchValue:() => console.log(num)
+  //   };
+  // }
 
+  // const {increment, decrement, fetchValue} = counter(0); 
+
+  // for(let i = 0; i < 50; i++) {
+  //    increment();
+  // } 
+  // fetchValue(); 
+
+  // for(let i = 0; i < 25; i++) {
+  //   decrement(); 
+  // }
+
+  // fetchValue(); 
+
+});
