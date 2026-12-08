@@ -269,24 +269,60 @@ document.addEventListener("DOMContentLoaded", () => {
   //? Q 19. Find the Largest element in an array using reduce() method
   // function findLargestELement(arr) {
   //   if (!arr) return;
-    // Approach one
-    // return arr.reduce((currentEle, ele) => {
-    //   if (currentEle > ele) return currentEle;
-    //   return ele;
-    // });
+  // Approach one
+  // return arr.reduce((currentEle, ele) => {
+  //   if (currentEle > ele) return currentEle;
+  //   return ele;
+  // });
 
-    // Approach two
-    // return arr.reduce((currentEle, ele) => Math.max(currentEle, ele));
+  // Approach two
+  // return arr.reduce((currentEle, ele) => Math.max(currentEle, ele));
   // }
 
   // console.log(findLargestELement([2, 10, 44, 25]));
-  // console.log(findLargestELement([15, 8, 32, 4, 50, 21])); 
+  // console.log(findLargestELement([15, 8, 32, 4, 50, 21]));
 
-  //? Q 20. Remove all occurrence of a specific element from an array 
-    // function removeELeOccurrence(arr, target) {
-    //   return arr.filter((ele) => ele !== target); 
-    // }
+  //? Q 20. Remove all occurrence of a specific element from an array
+  // function removeELeOccurrence(arr, target) {
+  //   return arr.filter((ele) => ele !== target);
+  // }
 
-    // console.log(removeELeOccurrence([10, 10, 20 ,10, 30], 10)); 
-    // console.log(removeELeOccurrence([10, 20 , 40, 50, 50, 30, 50, 60], 50))
+  // console.log(removeELeOccurrence([10, 10, 20 ,10, 30], 10));
+  // console.log(removeELeOccurrence([10, 20 , 40, 50, 50, 30, 50, 60], 50))
+
+  //? Q 21. Create a function that displays the current data and time in a specific format
+
+  // function displayDateFormat(ele) {
+  //   const currentDate = new Date();
+  //   ele.textContent = `${currentDate.toDateString()}`;
+  // }
+
+  // function displayTimeFormat(ele) {
+  //   const currentTime = new Date().toLocaleTimeString("en-US", {
+  //   hour: "2-digit",
+  //   minute: "2-digit",
+  //   second: "2-digit",
+  //   hour12: true,
+  // });;
+  //   ele.textContent = `${currentTime}`;
+  // }
+
+  // const wrapper = document.createElement("div");
+  // wrapper.style.border = '2px solid #fff';
+  // wrapper.style.width = '500px';
+  // wrapper.style.fontSize = '1rem';
+  // wrapper.style.padding = '16px';
+  // wrapper.style.margin = 'auto'; 
+  // wrapper.innerHTML = `Today Date: <span data-type="date"> </span> Current Time: <span data-type="time"> </span>`;
+  // document.querySelector("body").appendChild(wrapper);  
+  // const spans = document.querySelectorAll("span");
+  // spans.forEach((span) => {
+  //   if (span.dataset.type === "date") {
+  //     displayDateFormat(span);
+  //   }
+
+  //   if (span.dataset.type === "time") {
+  //     displayTimeFormat(span)
+  //   }
+  // });
 });
