@@ -280,5 +280,13 @@ document.addEventListener("DOMContentLoaded", () => {
   // }
 
   // console.log(findLargestELement([2, 10, 44, 25]));
-  // console.log(findLargestELement([15, 8, 32, 4, 50, 21]));
+  // console.log(findLargestELement([15, 8, 32, 4, 50, 21])); 
+
+  //? Q 20. Remove all occurrence of a specific element from an array 
+    // function removeELeOccurrence(arr, target) {
+    //   return arr.filter((ele) => ele !== target); 
+    // }
+
+    // console.log(removeELeOccurrence([10, 10, 20 ,10, 30], 10)); 
+    // console.log(removeELeOccurrence([10, 20 , 40, 50, 50, 30, 50, 60], 50))
 });
