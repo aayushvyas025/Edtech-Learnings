@@ -337,8 +337,21 @@ document.addEventListener("DOMContentLoaded", () => {
   //   return n * recursiveFactorial(n - 1);
   // }
 
-  // console.log(recursiveFactorial(5)); 
-  // console.log(recursiveFactorial(3)); 
+  // console.log(recursiveFactorial(5));
+  // console.log(recursiveFactorial(3));
 
-  //? Q 23. 
+  //? Q 23. Write a recursive function to calculate the nth fibonacci number.
+
+  //! Fibonacci sequence (often called fibonacci series) is a number pattern where each number is the sum of the two numbers right before it. How it works: Fn = Fn-1 + Fn-2
+
+  // function recursiveFibonacci(n) {
+  //   if (n <= 1) {
+  //     return 1;
+  //   }
+
+  //   let fibonacci = recursiveFibonacci(n - 1) + recursiveFibonacci(n - 2);
+
+  //   return fibonacci;
+  // }
+  // console.log(recursiveFibonacci(5));
 });
