@@ -312,9 +312,9 @@ document.addEventListener("DOMContentLoaded", () => {
   // wrapper.style.width = '500px';
   // wrapper.style.fontSize = '1rem';
   // wrapper.style.padding = '16px';
-  // wrapper.style.margin = 'auto'; 
+  // wrapper.style.margin = 'auto';
   // wrapper.innerHTML = `Today Date: <span data-type="date"> </span> Current Time: <span data-type="time"> </span>`;
-  // document.querySelector("body").appendChild(wrapper);  
+  // document.querySelector("body").appendChild(wrapper);
   // const spans = document.querySelectorAll("span");
   // spans.forEach((span) => {
   //   if (span.dataset.type === "date") {
@@ -325,4 +325,20 @@ document.addEventListener("DOMContentLoaded", () => {
   //     displayTimeFormat(span)
   //   }
   // });
+
+  //? Q 22. Write a recursive function to calculate the factorial of a given number
+  // function recursiveFactorial(n) {
+  //    if (!Number.isSafeInteger(n) || n < 0) {
+  //   throw new Error("Provide a non-negative safe integer");
+  // }
+
+  //   if (n === 0 || n === 1) return 1;
+
+  //   return n * recursiveFactorial(n - 1);
+  // }
+
+  // console.log(recursiveFactorial(5)); 
+  // console.log(recursiveFactorial(3)); 
+
+  //? Q 23. 
 });
