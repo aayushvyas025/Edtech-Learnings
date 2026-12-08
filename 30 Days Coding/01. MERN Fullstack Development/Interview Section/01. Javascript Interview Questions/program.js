@@ -354,4 +354,26 @@ document.addEventListener("DOMContentLoaded", () => {
   //   return fibonacci;
   // }
   // console.log(recursiveFibonacci(5));
+
+  //? Q 24. Write a function to find fibonacci series upto nth number both in recursive and non-recursive way.
+  // function nthFibonacci(n) {
+  //   if (n < 0) return;
+  //   let first = 0;
+  //   let second = 1;
+  //   for (let i = 0; i <= n; i++) {
+  //     console.log(first);
+  //     let next = first + second;
+  //     first = second;
+  //     second = next;
+  //   }
+  // }
+
+  // nthFibonacci(10);
+
+  // function recursiveNthFibonacci(n, first, second) {
+  //   if(n <= 0) return; 
+  //   console.log(first)
+  //   recursiveNthFibonacci(n - 1, second, first + second);
+  // }
+  // recursiveNthFibonacci(10, 1, 2)
 });
