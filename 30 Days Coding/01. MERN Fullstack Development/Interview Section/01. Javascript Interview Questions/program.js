@@ -194,14 +194,50 @@ document.addEventListener("DOMContentLoaded", () => {
   //   console.log(randomNum);
   // }
 
-  // generateRandomNum(6, 12); 
+  // generateRandomNum(6, 12);
 
-  //? Q 15. Write a function that takes an array of numbers and return a new array with only the even numbers 
+  //? Q 15. Write a function that takes an array of numbers and return a new array with only the even numbers
   // function generateEvenNumber(arr=[]) {
-  //  const filteredEvenNum = arr.filter((num) => num % 2 === 0); 
-  //  return filteredEvenNum; 
+  //  const filteredEvenNum = arr.filter((num) => num % 2 === 0);
+  //  return filteredEvenNum;
   // }
 
-  // const evenNumbers = generateEvenNumber([2, 5, 8, 9, 10, 11, 14, 29, 28]); 
-  // console.log(evenNumbers); 
+  // const evenNumbers = generateEvenNumber([2, 5, 8, 9, 10, 11, 14, 29, 28]);
+  // console.log(evenNumbers);
+
+  //? Q 16. Create Image gallery using dynamically generated elements
+  // const imagesURL = [
+  //   "https://images.unsplash.com/photo-1796577138913-d0f57103ff07?q=80&w=731&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+  //   "https://images.unsplash.com/photo-1796406966948-2dad4a73dd64?q=80&w=1172&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+  //   "https://images.unsplash.com/photo-1791395275711-4b0806fd87a4?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDE%3D",
+  //   "https://plus.unsplash.com/premium_photo-1796423943061-c260b93f8d28?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+  //   "https://images.unsplash.com/photo-1790274742874-f75c8ac9c875?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDE%3D",
+  //   "https://images.unsplash.com/photo-1796577138913-d0f57103ff07?q=80&w=731&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+  //   "https://images.unsplash.com/photo-1796406966948-2dad4a73dd64?q=80&w=1172&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+  //   "https://images.unsplash.com/photo-1791395275711-4b0806fd87a4?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDE%3D",
+  //   "https://plus.unsplash.com/premium_photo-1796423943061-c260b93f8d28?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+  //   "https://images.unsplash.com/photo-1790274742874-f75c8ac9c875?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDE%3D",
+  // ];
+  // const wrapper = document.createElement("div");
+  // const heading = document.createElement("h1");
+  // heading.textContent = "Image Gallery";
+  // heading.style.textAlign = "center";
+  // wrapper.appendChild(heading);
+  // wrapper.setAttribute("id", "wrapper");
+  // document.querySelector("body").appendChild(wrapper);
+  // function createImageGallery(src) {
+  //   if (!src) return;
+  //   const img = document.createElement("img");
+  //   img.src = src;
+  //   img.alt = "images";
+  //   img.height = 300;
+  //   img.width = 300;
+
+  //   return img;
+  // }
+
+  // imagesURL.forEach((src) => {
+  //   const image = createImageGallery(src);
+  //   wrapper.appendChild(image);
+  // });
 });
