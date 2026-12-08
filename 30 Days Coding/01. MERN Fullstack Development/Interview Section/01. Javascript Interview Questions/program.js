@@ -375,5 +375,18 @@ document.addEventListener("DOMContentLoaded", () => {
   //   console.log(first)
   //   recursiveNthFibonacci(n - 1, second, first + second);
   // }
-  // recursiveNthFibonacci(10, 1, 2)
+  // recursiveNthFibonacci(10, 1, 2) 
+
+  //? Q 25. Create a counter functions using closures that increments and return the count on each call 
+
+  // function count(num) { 
+  //   return () => console.log(++num); 
+  // }
+  
+  // const counter = count(0); 
+  // for(let i = 1;  i <=100; i++) {
+  //   counter();
+  // }
+
 });
+
