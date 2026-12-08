@@ -240,4 +240,20 @@ document.addEventListener("DOMContentLoaded", () => {
   //   const image = createImageGallery(src);
   //   wrapper.appendChild(image);
   // });
+
+  //? Q 17. Given a string, reverse all the words which have odd length. The even length words are not changed
+  // function reverseOddLengthStr(str = "") {
+  //   if (typeof str !== "string" || !str.trim()) {
+  //     alert("Enter valid string");
+  //   } else {
+  //     if (str.length % 2 !== 0) {
+  //       const reversedStr = str.split("").reverse().join("");
+  //       return reversedStr;
+  //     } else {
+  //       return str;
+  //     }
+  //   }
+  // }
+
+  // console.log(reverseOddLengthStr("Aayush Vyas"));
 });
