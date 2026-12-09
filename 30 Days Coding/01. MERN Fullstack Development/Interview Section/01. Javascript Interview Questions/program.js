@@ -408,6 +408,31 @@ document.addEventListener("DOMContentLoaded", () => {
   //   decrement(); 
   // }
 
-  // fetchValue(); 
+  // fetchValue();  
+
+  //? Q 27. Create a prototype of a product object with properties like name, price, and quantity. Add method to the product prototype to calculate the total value. 
+
+  function Product(name, price,  quantity) {
+    this.name = name; 
+    this.price = price; 
+    this.quantity = quantity; 
+  }
+
+  Product.prototype.totalValue = function() {
+    return `${(this.price * this. quantity).toLocaleString()} Rs`; 
+  }
+
+  // product one 
+  const productOne = new Product('PS-5', 50000, 2); 
+  console.log(productOne); 
+  const productOneBill = productOne.totalValue(); 
+  console.log(productOneBill);  
+
+ // product two 
+ const productTwo = new Product('LED', 150000, 3); 
+ console.log(productTwo); 
+
+ const productTwoBill = productTwo.totalValue(); 
+ console.log(productTwoBill); 
 
 });
