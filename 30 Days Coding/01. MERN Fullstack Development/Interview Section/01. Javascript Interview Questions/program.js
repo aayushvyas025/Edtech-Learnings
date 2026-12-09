@@ -447,8 +447,9 @@ document.addEventListener("DOMContentLoaded", () => {
   //     }
 
   //     const data = await response.json();
-     
+
   //     return { success: true, message: "Data fetched successfully", data };
+  // ! async-await function always return Promise Object
   //   } catch (error) {
   //     const message = `Error, while fetching data: ${error.message}`;
   //     console.error(message);
@@ -458,4 +459,29 @@ document.addEventListener("DOMContentLoaded", () => {
   // fetchData()
   //   .then((data) => console.log(data))
   //   .catch((err) => console.error(err));
+
+  //? Q 29. Implement a function that makes multiple API calls and process the data using callbacks.
+  // async function fetchData(url, callback) {
+  //   return await fetch(url)
+  //     .then((response) => response.json())
+  //     .then((data) => callback(data))
+  //     .catch((err) => console.log(err));
+  // }
+
+  // function displayData(data) {
+  //   console.log(data);
+  // }
+
+  // async function main() {
+  //   try {
+  //     await Promise.all([
+  //       fetchData("https://jsonplaceholder.typicode.com/posts/1", displayData),
+  //       fetchData("https://jsonplaceholder.typicode.com/posts", displayData),
+  //     ]);
+  //   } catch (error) {
+  //     console.error(`Error while Fetching multiple data: ${error.message}`);
+  //   }
+  // }
+
+  // main();
 });
