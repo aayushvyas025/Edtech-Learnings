@@ -397,42 +397,65 @@ document.addEventListener("DOMContentLoaded", () => {
   //   };
   // }
 
-  // const {increment, decrement, fetchValue} = counter(0); 
+  // const {increment, decrement, fetchValue} = counter(0);
 
   // for(let i = 0; i < 50; i++) {
   //    increment();
-  // } 
-  // fetchValue(); 
+  // }
+  // fetchValue();
 
   // for(let i = 0; i < 25; i++) {
-  //   decrement(); 
+  //   decrement();
   // }
 
-  // fetchValue();  
+  // fetchValue();
 
-  //? Q 27. Create a prototype of a product object with properties like name, price, and quantity. Add method to the product prototype to calculate the total value. 
+  //? Q 27. Create a prototype of a product object with properties like name, price, and quantity. Add method to the product prototype to calculate the total value.
 
-  function Product(name, price,  quantity) {
-    this.name = name; 
-    this.price = price; 
-    this.quantity = quantity; 
-  }
+  //   function Product(name, price,  quantity) {
+  //     this.name = name;
+  //     this.price = price;
+  //     this.quantity = quantity;
+  //   }
 
-  Product.prototype.totalValue = function() {
-    return `${(this.price * this. quantity).toLocaleString()} Rs`; 
-  }
+  //   Product.prototype.totalValue = function() {
+  //     return `${(this.price * this. quantity).toLocaleString()} Rs`;
+  //   }
 
-  // product one 
-  const productOne = new Product('PS-5', 50000, 2); 
-  console.log(productOne); 
-  const productOneBill = productOne.totalValue(); 
-  console.log(productOneBill);  
+  //   product one
+  //   const productOne = new Product('PS-5', 50000, 2);
+  //   console.log(productOne);
+  //   const productOneBill = productOne.totalValue();
+  //   console.log(productOneBill);
 
- // product two 
- const productTwo = new Product('LED', 150000, 3); 
- console.log(productTwo); 
+  //   product two
+  //  const productTwo = new Product('LED', 150000, 3);
+  //  console.log(productTwo);
 
- const productTwoBill = productTwo.totalValue(); 
- console.log(productTwoBill); 
+  //  const productTwoBill = productTwo.totalValue();
+  //  console.log(productTwoBill);
 
+  //? Q 28. Implement a try-catch block to handle an error that occurs during API data fetching.
+
+  // async function fetchData() {
+  //   try {
+  //     const response = await fetch(
+  //       "https://jsonplaceholder.typicode.com/posts",
+  //     );
+  //     if (!response.ok) {
+  //       throw new Error("Error, while fetching data");
+  //     }
+
+  //     const data = await response.json();
+     
+  //     return { success: true, message: "Data fetched successfully", data };
+  //   } catch (error) {
+  //     const message = `Error, while fetching data: ${error.message}`;
+  //     console.error(message);
+  //     return { success: false, message };
+  //   }
+  // }
+  // fetchData()
+  //   .then((data) => console.log(data))
+  //   .catch((err) => console.error(err));
 });
