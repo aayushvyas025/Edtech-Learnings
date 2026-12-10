@@ -484,4 +484,29 @@ document.addEventListener("DOMContentLoaded", () => {
   // }
 
   // main();
+
+  //? Q 30. Implement a function that makes multiple API calls and process the data using promises
+
+  function fetchData(url) {
+    return new Promise(async (resolve, reject) => {
+      if (typeof url === "string" && url.trim()) {
+        try {
+          const response = await fetch(url);
+          if (!response.ok) {
+            throw new Error(`HTTP: error ${response.status}`);
+          }
+          const data = await response.json();
+          resolve(data);
+        } catch (error) {
+          reject(error);
+        }
+      } else {
+        rej("Error Invalid Url");
+      }
+    });
+  }
+
+  fetchData('https://jsonplaceholder.typicode.com/posts/1')
+    .then((data) => console.log(data))
+    .catch((error) => console.log(error));
 });
