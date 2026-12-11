@@ -597,7 +597,23 @@ document.addEventListener("DOMContentLoaded", () => {
   // };
 
   // renderHeading();
-  // fetchImages("https://picsum.photos/v2/list"); 
+  // fetchImages("https://picsum.photos/v2/list");
 
-  //? Q 33. 
+  //? Q 33. Implement async-await function to fetch data from an API and handle errors using try/catch
+  // const fetchImages = async () => {
+  //   try {
+  //     const response = await fetch("https://picsum.photos/v2/list");
+  //     if (!response.ok) {
+  //       throw new Error(`HTTP: error ${response.status}`);
+  //     }
+  //     const data = await response.json();
+  //     return data;
+  //   } catch (error) {
+  //     console.error(`Error: while fetching images: ${error.images}`);
+  //   }
+  // };
+
+  // fetchImages()
+  //   .then((data) => console.log(data))
+  //   .catch((error) => console.error(error));
 });
