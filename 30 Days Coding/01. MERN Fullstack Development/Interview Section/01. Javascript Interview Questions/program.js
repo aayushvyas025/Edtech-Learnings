@@ -511,51 +511,93 @@ document.addEventListener("DOMContentLoaded", () => {
   //   .catch((error) => console.log(error));
 
   //? Q 31. Using promises to load multiple image asynchronously and display them in a web-page.
-  const images =[
-          "https://images.unsplash.com/photo-1796892335524-476440732705?q=80&w=1239&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
-          "https://plus.unsplash.com/premium_photo-1796764989036-0ffb0c810fec?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
-          "https://plus.unsplash.com/premium_photo-1792095219147-57cacdfca724?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
-          "https://images.unsplash.com/photo-1791394893007-89de13690930?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDE%3D",
-          "https://images.unsplash.com/photo-1791395276218-ca17cdadaa04?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDE%3D",
-          "https://images.unsplash.com/photo-1796747345854-58a08ecd84db?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
-          "https://images.unsplash.com/photo-1791395183978-cf6bd6d9dda9?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDE%3D",
-          "https://images.unsplash.com/photo-1790274742874-f75c8ac9c875?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDE%3D"
-        ] ;
+  //   const images =[
+  //           "https://images.unsplash.com/photo-1796892335524-476440732705?q=80&w=1239&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+  //           "https://plus.unsplash.com/premium_photo-1796764989036-0ffb0c810fec?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+  //           "https://plus.unsplash.com/premium_photo-1792095219147-57cacdfca724?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+  //           "https://images.unsplash.com/photo-1791394893007-89de13690930?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDE%3D",
+  //           "https://images.unsplash.com/photo-1791395276218-ca17cdadaa04?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDE%3D",
+  //           "https://images.unsplash.com/photo-1796747345854-58a08ecd84db?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+  //           "https://images.unsplash.com/photo-1791395183978-cf6bd6d9dda9?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDE%3D",
+  //           "https://images.unsplash.com/photo-1790274742874-f75c8ac9c875?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDE%3D"
+  //         ] ;
 
-  const fetchImages = () => {
-    return new Promise(async (resolve, reject) => {
-      if (true) {
-        resolve(images);
-      } else {
-        reject("Error Invalid URL");
-      }
-    });
-  };
+  //   const fetchImages = () => {
+  //     return new Promise(async (resolve, reject) => {
+  //       if (true) {
+  //         resolve(images);
+  //       } else {
+  //         reject("Error Invalid URL");
+  //       }
+  //     });
+  //   };
 
-  function renderHeading() {
-    const heading = document.createElement("h1");
-    heading.style.textAlign = "center";
-    heading.textContent = "Image Gallery";
-     document.querySelector("body").appendChild(heading);
-  }
+  //   function renderHeading() {
+  //     const heading = document.createElement("h1");
+  //     heading.style.textAlign = "center";
+  //     heading.textContent = "Image Gallery";
+  //      document.querySelector("body").appendChild(heading);
+  //   }
 
-  function renderImage(img) {
-    const imageEle = document.createElement("img");
-    imageEle.style.width = "300px";
-    imageEle.style.padding = "1rem";
-    imageEle.style.height = "300px";
-    document.querySelector("body").appendChild(imageEle);
-    imageEle.src = img;
-    imageEle.alt = `Images`;
-  }
+  //   function renderImage(img) {
+  //     const imageEle = document.createElement("img");
+  //     imageEle.style.width = "300px";
+  //     imageEle.style.padding = "1rem";
+  //     imageEle.style.height = "300px";
+  //     document.querySelector("body").appendChild(imageEle);
+  //     imageEle.src = img;
+  //     imageEle.alt = `Images`;
+  //   }
 
- renderHeading(); 
+  //  renderHeading();
 
-  fetchImages()
-    .then((data) => {
-      images.forEach((image) => {
-        renderImage(image);
-      });
-    })
-    .catch((error) => console.error(error));
+  //   fetchImages()
+  //     .then((data) => {
+  //       images.forEach((image) => {
+  //         renderImage(image);
+  //       });
+  //     })
+  //     .catch((error) => console.error(error));
+
+  //? Q 32. Using async-await to load multiple image asynchronously and display them in a web-page.
+
+  // function renderImage(img, alt) {
+  //   const imageEle = document.createElement("img");
+  //   imageEle.style.width = "300px";
+  //   imageEle.style.padding = "1rem";
+  //   imageEle.style.height = "300px";
+  //   document.querySelector("body").appendChild(imageEle);
+  //   imageEle.src = img;
+  //   imageEle.alt = alt;
+  // }
+
+  // function renderHeading() {
+  //   const heading = document.createElement("h1");
+  //   heading.style.textAlign = "center";
+  //   heading.textContent = "Image Gallery";
+  //   document.querySelector("body").appendChild(heading);
+  // }
+
+  // const fetchImages = async (img) => {
+  //   if (typeof img !== "string" || !img.trim()) return;
+  //   try {
+  //     const response = await fetch(img);
+  //     if (!response.ok) {
+  //       throw new Error(`HTTP: error ${response.status}`);
+  //     }
+  //     const data = await response.json();
+  //     data.forEach((image) => {
+  //       const {download_url, author} = image;
+  //       renderImage(download_url, author);
+  //       ;
+  //     });
+  //   } catch (error) {
+  //     console.error(`Error, while fetching images`);
+  //   }
+  // };
+
+  // renderHeading();
+  // fetchImages("https://picsum.photos/v2/list"); 
+
+  //? Q 33. 
 });
