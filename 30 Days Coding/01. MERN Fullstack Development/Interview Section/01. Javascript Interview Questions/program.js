@@ -689,7 +689,51 @@ document.addEventListener("DOMContentLoaded", () => {
   //     );
   //   },
   //   { capture: true },
-  // ); 
+  // );
 
-  
+  //? Q 35. Implement a click event on a parent element that triggers different actions based on the which child element was clicked
+  const grandParent = document.getElementById("grand-parent");
+  const parent = document.getElementById("parent");
+  const child = document.getElementById("child");
+  const grandChild = document.getElementById("grand-child");
+  const result = document.getElementById("result");
+
+  function giveBackgroundColor() {
+    grandChild.style.backgroundColor = "#FF7518";
+    child.style.backgroundColor = " #87CEEB";
+    parent.style.backgroundColor = "#E75480";
+    grandParent.style.backgroundColor = "#FFD700";
+  }
+
+  giveBackgroundColor();
+
+  grandParent.addEventListener("click", (e) => {
+    e.stopPropagation();
+    result.innerHTML = "";
+    result.textContent = "Grand Parent Clicked";
+    grandParent.style.backgroundColor = "#FFDB58";
+  });
+
+  parent.addEventListener("click", (e) => {
+    e.stopPropagation();
+    result.innerHTML = "";
+    result.textContent = "Parent Clicked Which Bubble ups to Grand Parent";
+    parent.style.backgroundColor = "#F8C8DC";
+  });
+
+  child.addEventListener("click", (e) => {
+    e.stopPropagation();
+    result.innerHTML = "";
+    result.textContent =
+      "Child Clicked Which Bubble ups to Grand Parent through Parent";
+    parent.style.backgroundColor = "#aae1ef85";
+  });
+
+  grandChild.addEventListener("click", (e) => {
+    e.stopPropagation();
+    result.innerHTML = "";
+    result.textContent =
+      "Grand Child which Bubble ups to Grand Parent through Parent, Child";
+    grandChild.style.BackgroundColor = "#9c5d15";
+  });
 });
