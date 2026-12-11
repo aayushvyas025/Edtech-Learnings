@@ -616,4 +616,23 @@ document.addEventListener("DOMContentLoaded", () => {
   // fetchImages()
   //   .then((data) => console.log(data))
   //   .catch((error) => console.error(error));
+
+  //? Q 34. Implement a form validation function that checks if all required fields are filled out.
+
+  // function checkValidity() {
+  //   if (!form.checkValidity()) {
+  //     const invalidField = form.querySelector(":invalid");
+
+  //   alert(`${invalidField.name} field is required`);
+
+  //   return;
+  //   }
+  //   alert("Form submitted");
+  // }
+
+  // const form = document.getElementById("form");
+  // form.addEventListener("submit", (e) => {
+  //   e.preventDefault();
+  //   checkValidity(); 
+  // });
 });
