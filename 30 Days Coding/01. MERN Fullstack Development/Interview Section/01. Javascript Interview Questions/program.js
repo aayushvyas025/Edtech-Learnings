@@ -633,6 +633,63 @@ document.addEventListener("DOMContentLoaded", () => {
   // const form = document.getElementById("form");
   // form.addEventListener("submit", (e) => {
   //   e.preventDefault();
-  //   checkValidity(); 
+  //   checkValidity();
   // });
+
+  //? Q 35. Create multiple nested elements and observe the event bubbling and capturing behavior.
+  // const grandParent = document.getElementById("grand-parent");
+  // const parent = document.getElementById("parent");
+  // const child = document.getElementById("child");
+  // const grandChild = document.getElementById("grand-child");
+
+  // function giveBackgroundColor() {
+  //   grandChild.style.backgroundColor = "orange";
+  //   child.style.backgroundColor = " #87CEEB";
+  //   parent.style.backgroundColor = "#E75480";
+  //   grandParent.style.backgroundColor = "#FFD700";
+  // }
+
+  // giveBackgroundColor();
+
+  /**
+   * Event Bubbling is the event in which it's bubble from current element upto it's last ancestor element for understanding we can assume child -> grand parent
+   *  Event Capturing which perform operation just opposite to event bubbling which traverse from top to bottom targeted element. we have to active with the help of passing true or {capture:true}
+   */
+  // grandParent.addEventListener(
+  //   "click",
+  //   () => {
+  //     console.log("Event Bubbling of Grand Parent");
+  //   },
+  //   true,
+  // );
+
+  // parent.addEventListener(
+  //   "click",
+  //   () => {
+  //     console.log("Event Bubbling of Parent which Bubble up to Grand Parent");
+  //   },
+  //   { capture: true },
+  // );
+
+  // child.addEventListener(
+  //   "click",
+  //   () => {
+  //     console.log(
+  //       "Event Bubbling of Child Which Bubble up to Grand Parent from Child, Parent in Between",
+  //     );
+  //   },
+  //   true,
+  // );
+
+  // grandChild.addEventListener(
+  //   "click",
+  //   () => {
+  //     console.log(
+  //       "Event Bubbling of Grand Child Which Bubble up to Grand Parent from Grand Parent, Child, Parent in Between",
+  //     );
+  //   },
+  //   { capture: true },
+  // ); 
+
+  
 });
