@@ -147,8 +147,79 @@ int main()
      *            = 2^5 + 2^4 + 0 + 0 + 2 + 1 
      *            = 32  + 16 + 2 + 1 
      *            = 51    
-     */
+     */ 
 
+     /**
+      * Typecasting in C++ 
+      *  
+      *  What is Typecasting ? 
+      *   Type casting means converting a value from one data type into another data type. 
+      * 
+      *  For example: converting int datatype int float datatype 
+      */ 
+     int num = 25; 
+      float result = (float)num; 
+     cout << result << endl;  // Output: 25 
+    
+     /**
+      * Here: 
+      *  - num is an integer 
+      *  - (float)num converts the integer into a float. 
+      *  - result stores the converted value. 
+      * 
+      * There are majorly two types of type conversion in C++ 
+      */
 
+      /**
+       * Types of Type Conversion 
+       *  - Implicit Casting (automatic conversion) 
+       *  - Explicit Casting (Manual conversion) 
+       * 
+       *  A. Implicit Type Casting (Automatically): 
+       *  When the compiler automatically converts one datatype into another datatype without requiring the programmer to explicitly specify the conversion. 
+       *   Let understand with example:  
+       */
+      int numOne = 30; 
+      // Convert into char datatype as we know internally char datatype is associated with intergers (ASCII value) 
+      char intChar = numOne; 
+      cout << intChar << endl; // Output: Empty String '' 
+
+      // Let's change the value of numOne 
+      numOne = 66; 
+     intChar = numOne; 
+     cout << intChar << endl; // Output: 'B' 
+ 
+     // Convert into bool type 
+     bool intBool = numOne; 
+     cout << intBool << endl; // Output: 1  means true 
+
+     // let's change value to 30 which is empty string in char type 
+     numOne = 30;
+      intBool = numOne; 
+      cout << intBool << endl;  // Output: 1 means true 
+
+      /**
+       * Explicit Type Casting: 
+       *  When the programmer manually converts one data type into another. 
+       * 
+       * Let understand with example:  
+       */
+      float pointValue = 69.22; 
+
+      // Let convert float value into int value with explicit type 
+      int intValue = (int)pointValue; 
+      cout << intValue << endl;  // Output: 69 
+     
+      // Here decimal value is discarded or trim-off not rounded off 
+
+      /**
+       * Now convert this int value into char type to see which character associated with this int value
+       */
+      char intCharacter = (char)intValue; 
+      cout << intCharacter << endl; // Output: E 
+
+     //! Note: For Type-casting always use explicit because type-casting more in developers hand rather than machine controller so it's best practice. 
+
+      
     return 0;
 }
