@@ -692,48 +692,78 @@ document.addEventListener("DOMContentLoaded", () => {
   // );
 
   //? Q 35. Implement a click event on a parent element that triggers different actions based on the which child element was clicked
-  const grandParent = document.getElementById("grand-parent");
-  const parent = document.getElementById("parent");
-  const child = document.getElementById("child");
-  const grandChild = document.getElementById("grand-child");
-  const result = document.getElementById("result");
+  // const grandParent = document.getElementById("grand-parent");
+  // const parent = document.getElementById("parent");
+  // const child = document.getElementById("child");
+  // const grandChild = document.getElementById("grand-child");
+  // const result = document.getElementById("result");
 
-  function giveBackgroundColor() {
-    grandChild.style.backgroundColor = "#FF7518";
-    child.style.backgroundColor = " #87CEEB";
-    parent.style.backgroundColor = "#E75480";
-    grandParent.style.backgroundColor = "#FFD700";
-  }
+  // function giveBackgroundColor() {
+  //   grandChild.style.backgroundColor = "#FF7518";
+  //   child.style.backgroundColor = " #87CEEB";
+  //   parent.style.backgroundColor = "#E75480";
+  //   grandParent.style.backgroundColor = "#FFD700";
+  // }
 
-  giveBackgroundColor();
+  // giveBackgroundColor();
 
-  grandParent.addEventListener("click", (e) => {
-    e.stopPropagation();
-    result.innerHTML = "";
-    result.textContent = "Grand Parent Clicked";
-    grandParent.style.backgroundColor = "#FFDB58";
-  });
+  // grandParent.addEventListener("click", (e) => {
+  //   e.stopPropagation();
+  //   result.innerHTML = "";
+  //   result.textContent = "Grand Parent Clicked";
+  //   grandParent.style.backgroundColor = "#FFDB58";
+  // });
 
-  parent.addEventListener("click", (e) => {
-    e.stopPropagation();
-    result.innerHTML = "";
-    result.textContent = "Parent Clicked Which Bubble ups to Grand Parent";
-    parent.style.backgroundColor = "#F8C8DC";
-  });
+  // parent.addEventListener("click", (e) => {
+  //   e.stopPropagation();
+  //   result.innerHTML = "";
+  //   result.textContent = "Parent Clicked Which Bubble ups to Grand Parent";
+  //   parent.style.backgroundColor = "#F8C8DC";
+  // });
 
-  child.addEventListener("click", (e) => {
-    e.stopPropagation();
-    result.innerHTML = "";
-    result.textContent =
-      "Child Clicked Which Bubble ups to Grand Parent through Parent";
-    parent.style.backgroundColor = "#aae1ef85";
-  });
+  // child.addEventListener("click", (e) => {
+  //   e.stopPropagation();
+  //   result.innerHTML = "";
+  //   result.textContent =
+  //     "Child Clicked Which Bubble ups to Grand Parent through Parent";
+  //   parent.style.backgroundColor = "#aae1ef85";
+  // });
 
-  grandChild.addEventListener("click", (e) => {
-    e.stopPropagation();
-    result.innerHTML = "";
-    result.textContent =
-      "Grand Child which Bubble ups to Grand Parent through Parent, Child";
-    grandChild.style.BackgroundColor = "#9c5d15";
-  });
+  // grandChild.addEventListener("click", (e) => {
+  //   e.stopPropagation();
+  //   result.innerHTML = "";
+  //   result.textContent =
+  //     "Grand Child which Bubble ups to Grand Parent through Parent, Child";
+  //   grandChild.style.BackgroundColor = "#9c5d15";
+  // });
+
+  /**
+   * ? Q 36. Your tasked is creating a countdown timer using javascript and the `setInterval` function. The countdown timer should start at 1 minute (60 seconds) and update every second until it reaches 00:00. when the countdown reaches zero, an alert should pop up to notify that the countdown is completed.
+   */
+  // const startBtn = document.getElementById("start-timer");
+  // const timer = document.getElementById("timer");
+
+  // let countdownSecond = 120;
+
+  // function updateTimerDisplay() {
+  //   const minute = Math.floor(countdownSecond / 60);
+  //   const seconds = countdownSecond % 60; 
+  //   const formattedTimer = `${minute.toString().padStart(2, "0")}:${seconds.toString().padStart(2, "0")}`;
+  //   timer.textContent = formattedTimer;
+  // }
+
+ 
+  // startBtn.addEventListener("click", () => {
+  //    function countDown() {
+  //   if (countdownSecond > 0) {
+  //     countdownSecond--;
+  //     updateTimerDisplay();
+  //   } else {
+  //     clearInterval(timerId);
+  //   }
+  // }
+  //   const timerId = setInterval(countDown, 1000);
+  // });
+
+  
 });
