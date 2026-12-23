@@ -970,12 +970,43 @@ document.addEventListener("DOMContentLoaded", () => {
   //   getBookAge() {
   //     return (new Date().getFullYear() - this.year);
   //   }
-  // } 
+  // }
 
-  // const book = new Book("You Don't Know JS", 'Kyle Simpson', 2015); 
-  // console.log(book); 
-  // const publicationAge = book.getBookAge(); 
+  // const book = new Book("You Don't Know JS", 'Kyle Simpson', 2015);
+  // console.log(book);
+  // const publicationAge = book.getBookAge();
   // console.log(publicationAge);
 
-  
+  /**
+   * ? Q 42. Create a subclass `Magazine` that extends the `Book` class with an additional property `issue`. Add a method to the `Magazine` class to get the magazine's issue number.
+   */
+
+  class Book {
+    constructor(title, author, year) {
+      this.title = title;
+      this.author = author;
+      this.year = year;
+    }
+
+    getBookAge() {
+      return new Date().getFullYear() - this.year;
+    }
+  }
+
+  class Magazine extends Book {
+    constructor(title, author, year, issue) {
+      super(title, author, year);
+      this.issue = issue;
+    }
+
+    getIssue() {
+      return this.issue; 
+    }
+  }
+
+  const magazine = new Magazine("Spider-man", "Marvel", 1990, "vol-1");
+  console.log(magazine);
+
+  console.log(magazine.getBookAge()); 
+  console.log(magazine.getIssue()); 
 });
