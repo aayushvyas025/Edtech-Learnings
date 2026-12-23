@@ -887,6 +887,28 @@ document.addEventListener("DOMContentLoaded", () => {
 //   } 
 // } 
 
-// timerId = setInterval(displayDynamicQuotes, 2000)
+// timerId = setInterval(displayDynamicQuotes, 2000) 
+
+/**
+ * ? Q 38. Write a regular expression to validate an email address  
+ */
+
+// const emailInput = document.getElementById('email-input');  
+// const btn = document.getElementById('btn'); 
+// const emailRegularExpression = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+ 
+//   function validateEmail(email) {
+//     return emailRegularExpression.test(email); 
+//   } 
+
+//   btn.addEventListener('click', () => {
+//     const isValidEmail = validateEmail(emailInput.value); 
+//     if(!isValidEmail) {
+//       alert('Invalid Email')
+//     }
+//     alert('Email Saved successfully')
+//   })
+
+
 
 });
