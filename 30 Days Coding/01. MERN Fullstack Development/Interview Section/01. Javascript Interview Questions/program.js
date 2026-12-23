@@ -747,12 +747,11 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // function updateTimerDisplay() {
   //   const minute = Math.floor(countdownSecond / 60);
-  //   const seconds = countdownSecond % 60; 
+  //   const seconds = countdownSecond % 60;
   //   const formattedTimer = `${minute.toString().padStart(2, "0")}:${seconds.toString().padStart(2, "0")}`;
   //   timer.textContent = formattedTimer;
   // }
 
- 
   // startBtn.addEventListener("click", () => {
   //    function countDown() {
   //   if (countdownSecond > 0) {
@@ -766,149 +765,177 @@ document.addEventListener("DOMContentLoaded", () => {
   // });
 
   /**
-   * ? Q 37. Write a javascript code to implement quote change feature 
+   * ? Q 37. Write a javascript code to implement quote change feature
    */
-// const simpleQuotes = [
-//   "Success is not final, failure is not fatal: it is the courage to continue that counts. — Winston Churchill",
-//   "Start where you are. Use what you have. Do what you can. — Arthur Ashe",
-//   "Success is the sum of small efforts, repeated day-in and day-out. — Robert Collier",
-//   "The most effective way to do it is to do it. — Amelia Earhart",
-//   "It does not matter how slowly you go as long as you do not stop. — Confucius",
-//   "I have not failed. I've just found 10,000 ways that won't work. — Thomas A. Edison",
-//   "You don't have to be great to start, but you have to start to be great. — Zig Ziglar",
-//   "Believe you can and you're halfway there. — Theodore Roosevelt",
-//   "Life isn't about finding yourself. Life is about creating yourself. — George Bernard Shaw",
-//   "Never give up on a dream just because of the time it will take to accomplish it. The time will pass anyway. — Earl Nightingale",
-//   "The only way to do great work is to love what you do. — Steve Jobs",
-//   "Don't watch the clock; do what it does. Keep going. — Sam Levenson",
-//   "Everything you've ever wanted is on the other side of fear. — George Addair",
-//   "Hardships often prepare ordinary people for an extraordinary destiny. — C.S. Lewis",
-//   "Do what you can, with what you have, where you are. — Theodore Roosevelt",
-//   "Action is the foundational key to all success. — Pablo Picasso",
-//   "Well done is better than well said. — Benjamin Franklin",
-//   "Whether you think you can or you think you can't, you're right. — Henry Ford",
-//   "The secret of getting ahead is getting started. — Mark Twain",
-//   "Quality is not an act, it is a habit. — Aristotle",
-//   "What you get by achieving your goals is not as important as what you become by achieving your goals. — Zig Ziglar",
-//   "Dream big and dare to fail. — Norman Vaughan",
-//   "You miss 100% of the shots you don't take. — Wayne Gretzky",
-//   "It always seems impossible until it's done. — Nelson Mandela",
-//   "Don't limit your challenges. Challenge your limits. — Jerry Dunn",
-//   "Discipline is the bridge between goals and accomplishment. — Jim Rohn",
-//   "If you're going through hell, keep going. — Winston Churchill",
-//   "Opportunities don't happen. You create them. — Chris Grosser",
-//   "Fall seven times, stand up eight. — Japanese Proverb",
-//   "Either you run the day or the day runs you. — Jim Rohn",
-//   "Your time is limited, don't waste it living someone else's life. — Steve Jobs",
-//   "If you want to lift yourself up, lift up someone else. — Booker T. Washington",
-//   "Strive not to be a success, but rather to be of value. — Albert Einstein",
-//   "I attribute my success to this: I never gave or took any excuse. — Florence Nightingale",
-//   "The best time to plant a tree was 20 years ago. The second best time is now. — Chinese Proverb",
-//   "An unexamined life is not worth living. — Socrates",
-//   "Eighty percent of success is showing up. — Woody Allen",
-//   "Winning isn't everything, but wanting to win is. — Vince Lombardi",
-//   "Every strike brings me closer to the next home run. — Babe Ruth",
-//   "Definiteness of purpose is the starting point of all achievement. — W. Clement Stone",
-//   "We become what we think about. — Earl Nightingale",
-//   "Life is 10% what happens to me and 90% of how I react to it. — Charles Swindoll",
-//   "The mind is everything. What you think you become. — Buddha",
-//   "The best revenge is massive success. — Frank Sinatra",
-//   "People often say that motivation doesn't last. Well, neither does bathing. That's why we recommend it daily. — Zig Ziglar",
-//   "Certain things catch your eye, but pursue only those that capture the heart. — Ancient Indian Proverb",
-//   "Believe and act as if it were impossible to fail. — Charles Kettering",
-//   "The difference between ordinary and extraordinary is that little extra. — Jimmy Johnson",
-//   "Change your thoughts and you change your world. — Norman Vincent Peale",
-//   "Nothing is impossible, the word itself says 'I'm possible'! — Audrey Hepburn",
-//   "The only limit to our realization of tomorrow will be our doubts of today. — Franklin D. Roosevelt",
-//   "Creativity is intelligence having fun. — Albert Einstein",
-//   "What lies behind us and what lies before us are tiny matters compared to what lies within us. — Ralph Waldo Emerson",
-//   "Do one thing every day that scares you. — Eleanor Roosevelt",
-//   "It is never too late to be what you might have been. — George Eliot",
-//   "Everything has beauty, but not everyone can see. — Confucius",
-//   "Happiness is not something readymade. It comes from your own actions. — Dalai Lama",
-//   "Whatever you are, be a good one. — Abraham Lincoln",
-//   "If you can dream it, you can do it. — Walt Disney",
-//   "Where there is a will, there is a way. — Pauline Kael",
-//   "A person who never made a mistake never tried anything new. — Albert Einstein",
-//   "You can never cross the ocean until you have the courage to lose sight of the shore. — Christopher Columbus",
-//   "Either write something worth reading or do something worth writing. — Benjamin Franklin",
-//   "Nothing will work unless you do. — Maya Angelou",
-//   "Go confidently in the direction of your dreams. Live the life you have imagined. — Henry David Thoreau",
-//   "Perfection is not attainable, but if we chase perfection we can catch excellence. — Vince Lombardi",
-//   "To handle yourself, use your head; to handle others, use your heart. — Eleanor Roosevelt",
-//   "Too many of us are not living our dreams because we are living our fears. — Les Brown",
-//   "Challenges are what make life interesting and overcoming them is what makes life meaningful. — Joshua J. Marine",
-//   "If you want to achieve greatness stop asking for permission. — Anonymous",
-//   "Things work out best for those who make the best of how things work out. — John Wooden",
-//   "To live a creative life, we must lose our fear of being wrong. — Joseph Chilton Pearce",
-//   "If you are not willing to risk the usual you will have to settle for the ordinary. — Jim Rohn",
-//   "Trust because you are willing to accept the risk, not because it's safe or certain. — Anonymous",
-//   "All our dreams can come true if we have the courage to pursue them. — Walt Disney",
-//   "Good things come to people who wait, but better things come to those who go out and get them. — Anonymous",
-//   "If you do what you always did, you will get what you always got. — Anonymous",
-//   "Successful entrepreneurs are givers and not takers of positive energy. — Anonymous",
-//   "Whenever you see a successful person you only see the public glories, never the private sacrifices to reach them. — Vaibhav Shah",
-//   "Try not to become a person of success, but rather try to become a person of value. — Albert Einstein",
-//   "Great minds discuss ideas; average minds discuss events; small minds discuss people. — Eleanor Roosevelt",
-//   "I have not failed. I've just found 10,000 ways that won't work. — Thomas Edison",
-//   "If you don't value your time, neither will others. Stop giving away your time and talents. — Kim Garst",
-//   "A successful man is one who can lay a firm foundation with the bricks others have thrown at him. — David Brinkley",
-//   "No one can make you feel inferior without your consent. — Eleanor Roosevelt",
-//   "The whole secret of a successful life is to find out what is one's destiny to do, and then do it. — Henry Ford",
-//   "If you're going through hell keep going. — Winston Churchill",
-//   "What seems to us as bitter trials are often blessings in disguise. — Oscar Wilde",
-//   "The distance between insanity and genius is measured only by success. — Bruce Feirstein",
-//   "When you stop chasing the wrong things, you give the right things a chance to catch you. — Lolly Daskal",
-//   "Don't be afraid to give up the good to go for the great. — John D. Rockefeller",
-//   "No masterpiece was ever created by a lazy artist. — Anonymous",
-//   "If you can't explain it simply, you don't understand it well enough. — Albert Einstein",
-//   "Blessed are those who can give without remembering and take without forgetting. — Elizabeth Bibesco",
-//   "Do one thing every day that scares you. — Anonymous",
-//   "What's the point of being alive if you don't at least try to do something remarkable. — John Green",
-//   "Life is not about finding yourself. Life is about creating yourself. — Lolly Daskal",
-//   "Nothing in the world is more common than unsuccessful people with talent. — Anonymous",
-//   "Knowledge is being aware of what you can do. Wisdom is knowing when not to do it. — Anonymous",
-//   "Your problem isn't the problem. Your reaction is the problem. — Anonymous"
-// ];
+  // const simpleQuotes = [
+  //   "Success is not final, failure is not fatal: it is the courage to continue that counts. — Winston Churchill",
+  //   "Start where you are. Use what you have. Do what you can. — Arthur Ashe",
+  //   "Success is the sum of small efforts, repeated day-in and day-out. — Robert Collier",
+  //   "The most effective way to do it is to do it. — Amelia Earhart",
+  //   "It does not matter how slowly you go as long as you do not stop. — Confucius",
+  //   "I have not failed. I've just found 10,000 ways that won't work. — Thomas A. Edison",
+  //   "You don't have to be great to start, but you have to start to be great. — Zig Ziglar",
+  //   "Believe you can and you're halfway there. — Theodore Roosevelt",
+  //   "Life isn't about finding yourself. Life is about creating yourself. — George Bernard Shaw",
+  //   "Never give up on a dream just because of the time it will take to accomplish it. The time will pass anyway. — Earl Nightingale",
+  //   "The only way to do great work is to love what you do. — Steve Jobs",
+  //   "Don't watch the clock; do what it does. Keep going. — Sam Levenson",
+  //   "Everything you've ever wanted is on the other side of fear. — George Addair",
+  //   "Hardships often prepare ordinary people for an extraordinary destiny. — C.S. Lewis",
+  //   "Do what you can, with what you have, where you are. — Theodore Roosevelt",
+  //   "Action is the foundational key to all success. — Pablo Picasso",
+  //   "Well done is better than well said. — Benjamin Franklin",
+  //   "Whether you think you can or you think you can't, you're right. — Henry Ford",
+  //   "The secret of getting ahead is getting started. — Mark Twain",
+  //   "Quality is not an act, it is a habit. — Aristotle",
+  //   "What you get by achieving your goals is not as important as what you become by achieving your goals. — Zig Ziglar",
+  //   "Dream big and dare to fail. — Norman Vaughan",
+  //   "You miss 100% of the shots you don't take. — Wayne Gretzky",
+  //   "It always seems impossible until it's done. — Nelson Mandela",
+  //   "Don't limit your challenges. Challenge your limits. — Jerry Dunn",
+  //   "Discipline is the bridge between goals and accomplishment. — Jim Rohn",
+  //   "If you're going through hell, keep going. — Winston Churchill",
+  //   "Opportunities don't happen. You create them. — Chris Grosser",
+  //   "Fall seven times, stand up eight. — Japanese Proverb",
+  //   "Either you run the day or the day runs you. — Jim Rohn",
+  //   "Your time is limited, don't waste it living someone else's life. — Steve Jobs",
+  //   "If you want to lift yourself up, lift up someone else. — Booker T. Washington",
+  //   "Strive not to be a success, but rather to be of value. — Albert Einstein",
+  //   "I attribute my success to this: I never gave or took any excuse. — Florence Nightingale",
+  //   "The best time to plant a tree was 20 years ago. The second best time is now. — Chinese Proverb",
+  //   "An unexamined life is not worth living. — Socrates",
+  //   "Eighty percent of success is showing up. — Woody Allen",
+  //   "Winning isn't everything, but wanting to win is. — Vince Lombardi",
+  //   "Every strike brings me closer to the next home run. — Babe Ruth",
+  //   "Definiteness of purpose is the starting point of all achievement. — W. Clement Stone",
+  //   "We become what we think about. — Earl Nightingale",
+  //   "Life is 10% what happens to me and 90% of how I react to it. — Charles Swindoll",
+  //   "The mind is everything. What you think you become. — Buddha",
+  //   "The best revenge is massive success. — Frank Sinatra",
+  //   "People often say that motivation doesn't last. Well, neither does bathing. That's why we recommend it daily. — Zig Ziglar",
+  //   "Certain things catch your eye, but pursue only those that capture the heart. — Ancient Indian Proverb",
+  //   "Believe and act as if it were impossible to fail. — Charles Kettering",
+  //   "The difference between ordinary and extraordinary is that little extra. — Jimmy Johnson",
+  //   "Change your thoughts and you change your world. — Norman Vincent Peale",
+  //   "Nothing is impossible, the word itself says 'I'm possible'! — Audrey Hepburn",
+  //   "The only limit to our realization of tomorrow will be our doubts of today. — Franklin D. Roosevelt",
+  //   "Creativity is intelligence having fun. — Albert Einstein",
+  //   "What lies behind us and what lies before us are tiny matters compared to what lies within us. — Ralph Waldo Emerson",
+  //   "Do one thing every day that scares you. — Eleanor Roosevelt",
+  //   "It is never too late to be what you might have been. — George Eliot",
+  //   "Everything has beauty, but not everyone can see. — Confucius",
+  //   "Happiness is not something readymade. It comes from your own actions. — Dalai Lama",
+  //   "Whatever you are, be a good one. — Abraham Lincoln",
+  //   "If you can dream it, you can do it. — Walt Disney",
+  //   "Where there is a will, there is a way. — Pauline Kael",
+  //   "A person who never made a mistake never tried anything new. — Albert Einstein",
+  //   "You can never cross the ocean until you have the courage to lose sight of the shore. — Christopher Columbus",
+  //   "Either write something worth reading or do something worth writing. — Benjamin Franklin",
+  //   "Nothing will work unless you do. — Maya Angelou",
+  //   "Go confidently in the direction of your dreams. Live the life you have imagined. — Henry David Thoreau",
+  //   "Perfection is not attainable, but if we chase perfection we can catch excellence. — Vince Lombardi",
+  //   "To handle yourself, use your head; to handle others, use your heart. — Eleanor Roosevelt",
+  //   "Too many of us are not living our dreams because we are living our fears. — Les Brown",
+  //   "Challenges are what make life interesting and overcoming them is what makes life meaningful. — Joshua J. Marine",
+  //   "If you want to achieve greatness stop asking for permission. — Anonymous",
+  //   "Things work out best for those who make the best of how things work out. — John Wooden",
+  //   "To live a creative life, we must lose our fear of being wrong. — Joseph Chilton Pearce",
+  //   "If you are not willing to risk the usual you will have to settle for the ordinary. — Jim Rohn",
+  //   "Trust because you are willing to accept the risk, not because it's safe or certain. — Anonymous",
+  //   "All our dreams can come true if we have the courage to pursue them. — Walt Disney",
+  //   "Good things come to people who wait, but better things come to those who go out and get them. — Anonymous",
+  //   "If you do what you always did, you will get what you always got. — Anonymous",
+  //   "Successful entrepreneurs are givers and not takers of positive energy. — Anonymous",
+  //   "Whenever you see a successful person you only see the public glories, never the private sacrifices to reach them. — Vaibhav Shah",
+  //   "Try not to become a person of success, but rather try to become a person of value. — Albert Einstein",
+  //   "Great minds discuss ideas; average minds discuss events; small minds discuss people. — Eleanor Roosevelt",
+  //   "I have not failed. I've just found 10,000 ways that won't work. — Thomas Edison",
+  //   "If you don't value your time, neither will others. Stop giving away your time and talents. — Kim Garst",
+  //   "A successful man is one who can lay a firm foundation with the bricks others have thrown at him. — David Brinkley",
+  //   "No one can make you feel inferior without your consent. — Eleanor Roosevelt",
+  //   "The whole secret of a successful life is to find out what is one's destiny to do, and then do it. — Henry Ford",
+  //   "If you're going through hell keep going. — Winston Churchill",
+  //   "What seems to us as bitter trials are often blessings in disguise. — Oscar Wilde",
+  //   "The distance between insanity and genius is measured only by success. — Bruce Feirstein",
+  //   "When you stop chasing the wrong things, you give the right things a chance to catch you. — Lolly Daskal",
+  //   "Don't be afraid to give up the good to go for the great. — John D. Rockefeller",
+  //   "No masterpiece was ever created by a lazy artist. — Anonymous",
+  //   "If you can't explain it simply, you don't understand it well enough. — Albert Einstein",
+  //   "Blessed are those who can give without remembering and take without forgetting. — Elizabeth Bibesco",
+  //   "Do one thing every day that scares you. — Anonymous",
+  //   "What's the point of being alive if you don't at least try to do something remarkable. — John Green",
+  //   "Life is not about finding yourself. Life is about creating yourself. — Lolly Daskal",
+  //   "Nothing in the world is more common than unsuccessful people with talent. — Anonymous",
+  //   "Knowledge is being aware of what you can do. Wisdom is knowing when not to do it. — Anonymous",
+  //   "Your problem isn't the problem. Your reaction is the problem. — Anonymous"
+  // ];
 
-// const quotesDisplay =  document.getElementById('quotes'); 
-// let timerId = null; 
-// let quotesIndex = 0; 
-// function displayDynamicQuotes() {
-//   if(quotesIndex < simpleQuotes.length) {
-//     quotesDisplay.textContent = simpleQuotes[quotesIndex]; 
-//      quotesIndex++;
-//   }else {
-//     clearInterval(timerId); 
-//     here we can do two thing call again displayDynamicQuotes() or just show simple exit text 
-//     quotesDisplay.textContent = 'Thanks for reading all the quotes'
-//     quotesIndex = 0; 
-//     setInterval(displayDynamicQuotes, 1000)
-//   } 
-// } 
+  // const quotesDisplay =  document.getElementById('quotes');
+  // let timerId = null;
+  // let quotesIndex = 0;
+  // function displayDynamicQuotes() {
+  //   if(quotesIndex < simpleQuotes.length) {
+  //     quotesDisplay.textContent = simpleQuotes[quotesIndex];
+  //      quotesIndex++;
+  //   }else {
+  //     clearInterval(timerId);
+  //     here we can do two thing call again displayDynamicQuotes() or just show simple exit text
+  //     quotesDisplay.textContent = 'Thanks for reading all the quotes'
+  //     quotesIndex = 0;
+  //     setInterval(displayDynamicQuotes, 1000)
+  //   }
+  // }
 
-// timerId = setInterval(displayDynamicQuotes, 2000) 
+  // timerId = setInterval(displayDynamicQuotes, 2000)
 
-/**
- * ? Q 38. Write a regular expression to validate an email address  
- */
+  /**
+   * ? Q 38. Write a regular expression to validate an email address
+   */
 
-// const emailInput = document.getElementById('email-input');  
-// const btn = document.getElementById('btn'); 
-// const emailRegularExpression = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
- 
-//   function validateEmail(email) {
-//     return emailRegularExpression.test(email); 
-//   } 
+  // const emailInput = document.getElementById('email-input');
+  // const btn = document.getElementById('btn');
+  // const emailRegularExpression = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
 
-//   btn.addEventListener('click', () => {
-//     const isValidEmail = validateEmail(emailInput.value); 
-//     if(!isValidEmail) {
-//       alert('Invalid Email')
-//     }
-//     alert('Email Saved successfully')
-//   })
+  //   function validateEmail(email) {
+  //     return emailRegularExpression.test(email);
+  //   }
 
+  //   btn.addEventListener('click', () => {
+  //     const isValidEmail = validateEmail(emailInput.value);
+  //     if(!isValidEmail) {
+  //       alert('Invalid Email')
+  //     }
+  //     alert('Email Saved successfully')
+  //   })
 
+  /**
+   * ? Q 39. Create a Javascript function that generates a 2D array with the specified numbers of row and columns. Each element in the array should contain the sum of it's row index and column index. Once you have created the array, write two more function to display the array in its original form and in reverse
+   */
 
+  // function createTwoDArray(row, col) {
+  //   const twoDArr = [];
+
+  //   for (let rowIdx = 0; rowIdx < row; rowIdx++) {
+  //     const currentRow = [];
+  //     for (let colIdx = 0; colIdx < col; colIdx++) {
+  //       currentRow.push(rowIdx + colIdx);
+  //     }
+  //     twoDArr.push(currentRow);
+  //   }
+  //   return twoDArr;
+  // }
+
+  // function displayTwoDArray(arr) {
+  //   console.log(arr);
+  // }
+
+  // function reverseArray(arr = []) {
+  //   return arr.toReversed(); 
+  //    It returns new array
+  // }
+
+  // const twoDArr = createTwoDArray(6, 3);
+  // displayTwoDArray(twoDArr);
+  // const reverseTwoDArr = reverseArray(twoDArr);
+  // console.log(reverseTwoDArr);
 });
