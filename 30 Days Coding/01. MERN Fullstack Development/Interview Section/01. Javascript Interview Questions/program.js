@@ -930,7 +930,7 @@ document.addEventListener("DOMContentLoaded", () => {
   // }
 
   // function reverseArray(arr = []) {
-  //   return arr.toReversed(); 
+  //   return arr.toReversed();
   //    It returns new array
   // }
 
@@ -938,4 +938,21 @@ document.addEventListener("DOMContentLoaded", () => {
   // displayTwoDArray(twoDArr);
   // const reverseTwoDArr = reverseArray(twoDArr);
   // console.log(reverseTwoDArr);
+
+  /**
+   * ? Q 40. Destructure an objects to get its properties
+   *
+   */
+  // const user = {
+  //   name: "Aayush Vyas",
+  //   age: 27,
+  //   citizen: "Indian",
+  //   city: "Indore",
+  //   state: "Madhya Pradesh",
+  //   country: "India",
+  // };
+  // console.log(user)
+  // destructuring the object into distinct variable value
+  // const { name, age, citizen, city, state, country } = user;
+  // console.log(name, age, citizen, city, state, country);
 });
