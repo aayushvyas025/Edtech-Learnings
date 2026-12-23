@@ -955,4 +955,27 @@ document.addEventListener("DOMContentLoaded", () => {
   // destructuring the object into distinct variable value
   // const { name, age, citizen, city, state, country } = user;
   // console.log(name, age, citizen, city, state, country);
+
+  /**
+   * ? Q 41. Create a class representing a book with properties like title, author, and year. Add a method to the book class to get the book's age (current year - year of publication)
+   */
+
+  // class Book {
+  //   constructor(title, author, year) {
+  //     this.title = title;
+  //     this.author = author;
+  //     this.year = year;
+  //   }
+
+  //   getBookAge() {
+  //     return (new Date().getFullYear() - this.year);
+  //   }
+  // } 
+
+  // const book = new Book("You Don't Know JS", 'Kyle Simpson', 2015); 
+  // console.log(book); 
+  // const publicationAge = book.getBookAge(); 
+  // console.log(publicationAge);
+
+  
 });
