@@ -1013,13 +1013,13 @@ document.addEventListener("DOMContentLoaded", () => {
   /**
    * ? Q 43.  Create an Object `person` with properties like name and age. Then create a new object `student` that inherits from `person` and has additional property `studentId`. Add a method to the `person` object and demonstrate that `student` also has access to it. 
    */
-   const person = {
-    name:'Aayush Vyas', 
-    age:27, 
-    getIntroduce:function() {
-      return `Hello my name is ${this.name} and ${this.age} year old.`
-    }
-   } 
+  //  const person = {
+  //   name:'Aayush Vyas', 
+  //   age:27, 
+  //   getIntroduce:function() {
+  //     return `Hello my name is ${this.name} and ${this.age} year old.`
+  //   }
+  //  } 
    
    // Here we do prototypal inheritance  with dunder proto
 
@@ -1030,9 +1030,25 @@ document.addEventListener("DOMContentLoaded", () => {
   //  student.__proto__ = person;  here we are using dunder proto 
 
    // We can use Object.create() method also for prototypal inheritance  
-  const student  = Object.create(person); 
-  student.studentId = 12344; 
-   console.log(student.getIntroduce());
-   console.log(student); 
+  // const student  = Object.create(person); 
+  // student.studentId = 12344; 
+  //  console.log(student.getIntroduce());
+  //  console.log(student);  
+
+  /**
+   * ? Q 44. Create a function that determines whether a number is oddish or evenish. A number is Oddish if the sum of all of its digits is odd, and a number is Oddish, return Oddish. Otherwise, return Evenish.  
+   */
+
+//   function checkSumEvenOrOdd(...numbers) {
+//     const sum = numbers.reduce((curVal, nextVal) => curVal + nextVal); 
+//     if(sum % 2 == 0) {
+//       return `Evenish: ${sum}`;
+//     }else {
+//       return `Oddish: ${sum}`; 
+//     }
+//   }
+
+//  console.log(checkSumEvenOrOdd(1, 4, 8, 9 ,19, 20)); 
+//  console.log(checkSumEvenOrOdd(1, 2, 1)); 
   
 });
