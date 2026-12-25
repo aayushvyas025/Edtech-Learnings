@@ -981,32 +981,58 @@ document.addEventListener("DOMContentLoaded", () => {
    * ? Q 42. Create a subclass `Magazine` that extends the `Book` class with an additional property `issue`. Add a method to the `Magazine` class to get the magazine's issue number.
    */
 
-  class Book {
-    constructor(title, author, year) {
-      this.title = title;
-      this.author = author;
-      this.year = year;
+  // class Book {
+  //   constructor(title, author, year) {
+  //     this.title = title;
+  //     this.author = author;
+  //     this.year = year;
+  //   }
+
+  //   getBookAge() {
+  //     return new Date().getFullYear() - this.year;
+  //   }
+  // }
+
+  // class Magazine extends Book {
+  //   constructor(title, author, year, issue) {
+  //     super(title, author, year);
+  //     this.issue = issue;
+  //   }
+
+  //   getIssue() {
+  //     return this.issue; 
+  //   }
+  // }
+
+  // const magazine = new Magazine("Spider-man", "Marvel", 1990, "vol-1");
+  // console.log(magazine);
+
+  // console.log(magazine.getBookAge()); 
+  // console.log(magazine.getIssue());  
+
+  /**
+   * ? Q 43.  Create an Object `person` with properties like name and age. Then create a new object `student` that inherits from `person` and has additional property `studentId`. Add a method to the `person` object and demonstrate that `student` also has access to it. 
+   */
+   const person = {
+    name:'Aayush Vyas', 
+    age:27, 
+    getIntroduce:function() {
+      return `Hello my name is ${this.name} and ${this.age} year old.`
     }
+   } 
+   
+   // Here we do prototypal inheritance  with dunder proto
 
-    getBookAge() {
-      return new Date().getFullYear() - this.year;
-    }
-  }
+  //  const student = {
+  //   studentId:2
+  //  }
+   
+  //  student.__proto__ = person;  here we are using dunder proto 
 
-  class Magazine extends Book {
-    constructor(title, author, year, issue) {
-      super(title, author, year);
-      this.issue = issue;
-    }
-
-    getIssue() {
-      return this.issue; 
-    }
-  }
-
-  const magazine = new Magazine("Spider-man", "Marvel", 1990, "vol-1");
-  console.log(magazine);
-
-  console.log(magazine.getBookAge()); 
-  console.log(magazine.getIssue()); 
+   // We can use Object.create() method also for prototypal inheritance  
+  const student  = Object.create(person); 
+  student.studentId = 12344; 
+   console.log(student.getIntroduce());
+   console.log(student); 
+  
 });
