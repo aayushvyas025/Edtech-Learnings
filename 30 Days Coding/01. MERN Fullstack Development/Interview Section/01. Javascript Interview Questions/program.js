@@ -1141,5 +1141,95 @@ document.addEventListener("DOMContentLoaded", () => {
   //   ),
   // );
 
-  
+  /**
+   * ? Q 49 Create a function that takes in a sentence and return a running list o consonants per word.
+   *
+   */
+
+  // function countVowels(str, count = 0, arr = []) {
+  //   const strArr = str.toLowerCase().trim().split("");
+
+  //   for (const char of strArr) {
+  //     if (
+  //       char === "a" ||
+  //       char === "e" ||
+  //       char === "i" ||
+  //       char === "o" ||
+  //       char === "u"
+  //     ) {
+  //       count++;
+  //     }
+  //   }
+
+  //   arr.push(count);
+  // }
+
+  // function countConsonants(str, count = 0, arr = []) {
+  //   const strArr = str.toLowerCase().trim().split("");
+  //   for (const char of strArr) {
+  //     if (
+  //       char === "a" ||
+  //       char === "e" ||
+  //       char === "i" ||
+  //       char === "o" ||
+  //       char === "u"
+  //     ) {
+  //       count += 0;
+  //     } else {
+  //       count++;
+  //     }
+  //   }
+  //   arr.push(count);
+  // }
+
+  // function findVowelsAndConsonants(str) {
+  //   const wordsArr = str.trim().toLowerCase().split(" ");
+  //   let vowels = [];
+  //   let consonants = [];
+
+  //   for (let word of wordsArr) {
+  //     countVowels(word, 0, vowels);
+  //     countConsonants(word, 0, consonants);
+  //   }
+
+  //   return {
+  //     consonants: consonants.reduce((total, value) => total + value, 0),
+  //     vowels: vowels.reduce((total, value) => total + value, 0),
+  //   };
+  // }
+
+  // console.log(findVowelsAndConsonants("Aayush"));
+
+  /**
+   * ? Q 50. Create function that takes the month and year (as integers) and returns the numbers of day in that month.
+   */
+
+  // function days(month, year) {
+  //   if (month === 2) {
+  //     const isLeapYear = (year  % 4 === 0) ||   year % 400 === 0  ;
+  //     if (isLeapYear) {
+  //       return 29;
+  //     }
+
+  //     return 28;
+  //   }
+
+  //   if (month === 8 || month === 12) {
+  //     return 31;
+  //   }
+
+  //   if (month % 2 === 0 || month === 11) {
+  //     return 30;
+  //   }
+
+  //   return 31;
+  // }
+
+  // console.log(days(1, 2008));
+  // console.log(days(2, 2000));
+  // console.log(days(3, 2008));
+  // console.log(days(4, 2008));
+  // console.log(days(5, 2008));
+  // console.log(days(11, 2008));
+  // console.log(days(12, 2008));
 });
