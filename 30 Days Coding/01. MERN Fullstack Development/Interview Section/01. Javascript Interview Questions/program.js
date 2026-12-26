@@ -1076,16 +1076,36 @@ document.addEventListener("DOMContentLoaded", () => {
    * ? Q 46. Create a function that takes an array of objects (groceries) which calculates the total price and return it as a number.
    */
 
-  function calculatePrice(arr) {
-    if (!arr) return;
+  // function calculatePrice(arr) {
+  //   if (!arr) return;
 
-    return arr.reduce((total, item) => total + item.price * item.quantity, 0);
-  }
+  //   return arr.reduce((total, item) => total + item.price * item.quantity, 0);
+  // }
 
-  console.log(
-    calculatePrice([
-      { title: "Bluetooth earbuds", price: 2000, quantity: 2 },
-      { title: "milk", price: 60, quantity: 2 },
-    ]),
-  );
+  // console.log(
+  //   calculatePrice([
+  //     { title: "Bluetooth earbuds", price: 2000, quantity: 2 },
+  //     { title: "milk", price: 60, quantity: 2 },
+  //   ]),
+  // );
+
+  /**
+   * ? Q 47. Create a  function that takes an array of numbers and return "Boom!" if the digit 7 appears in the array. Otherwise, return "there is no 7 in the array".
+   */
+  // function sevenBoom(arr) {
+  //   for (const ele of arr) {
+  //     if (ele === 7 || ele % 10 === 7) {
+  //       return "Boom!";
+  //     }
+  //   }
+  //   return "There is no 7";
+  // }
+
+  // console.log(sevenBoom([10, 80, 28, 30, 97]));
+  // console.log(sevenBoom([120, 155, 197, 200]));
+  // console.log(sevenBoom([2, 30, 34, 55, 78]));
+
+  /**
+   * ? Q 48. 
+   */
 });
