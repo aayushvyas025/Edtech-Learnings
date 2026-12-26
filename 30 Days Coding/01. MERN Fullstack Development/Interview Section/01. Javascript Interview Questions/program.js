@@ -1106,6 +1106,40 @@ document.addEventListener("DOMContentLoaded", () => {
   // console.log(sevenBoom([2, 30, 34, 55, 78]));
 
   /**
-   * ? Q 48. 
+   * ? Q 48. Create a function that takes a string as an argument. The function must return a string containing 1s and 0s based on the string argument words. If any word in the argument is not equal to "zero" or "one" (case sensitive), you should ignore it The return string should be a multiple of 8, if the string is not a multiple of 8 you should remove the number is excess.
    */
+
+  // function strToBit(str) {
+  //   if (str === "zero") return 0;
+  //   if (str === "one") return 1;
+  //   return "";
+  // }
+
+  // function stringToBinary(str) {
+  //   const wordBits = str.toLowerCase().trim().split(" ");
+  //   const bytes = wordBits.length % 8 === 0;
+  //   const binary = [];
+
+  //   if (!bytes) {
+  //     alert("Binary Equivalent should be in Byte Format");
+  //   }
+
+  //   for (let bits of wordBits) {
+  //     const convertedBits = strToBit(bits);
+  //     if (convertedBits === "") {
+  //       return "Invalid Bits";
+  //     }
+  //     binary.push(convertedBits);
+  //   }
+
+  //   return binary.join("");
+  // }
+
+  // console.log(
+  //   stringToBinary(
+  //     "Zero Zero Zero Zero Zero Zero Zero Zero Zero Zero Zero Zero Zero One One One",
+  //   ),
+  // );
+
+  
 });
