@@ -1052,7 +1052,7 @@ document.addEventListener("DOMContentLoaded", () => {
   //  console.log(checkSumEvenOrOdd(1, 2, 1));
 
   /**
-   * ? Q 44. Given a string, reverse all the words which have odd length. then length words are not changed.
+   * ? Q 45. Given a string, reverse all the words which have odd length. then length words are not changed.
    */
 
   // function reverseOddLengthStr(str) {
@@ -1071,4 +1071,21 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // console.log(reverseOddLengthStr("One two four"));
   // console.log(reverseOddLengthStr("Aayush"));
+
+  /**
+   * ? Q 46. Create a function that takes an array of objects (groceries) which calculates the total price and return it as a number.
+   */
+
+  function calculatePrice(arr) {
+    if (!arr) return;
+
+    return arr.reduce((total, item) => total + item.price * item.quantity, 0);
+  }
+
+  console.log(
+    calculatePrice([
+      { title: "Bluetooth earbuds", price: 2000, quantity: 2 },
+      { title: "milk", price: 60, quantity: 2 },
+    ]),
+  );
 });
