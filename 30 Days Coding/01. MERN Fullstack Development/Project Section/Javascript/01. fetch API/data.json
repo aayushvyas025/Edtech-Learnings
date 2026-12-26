@@ -1,0 +1,70 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Aarav Sharma",
+      "email": "aarav.sharma@example.com",
+      "role": "Frontend Developer",
+      "isActive": true,
+      "avatar": "https://pravatar.cc"
+    },
+    {
+      "id": 2,
+      "name": "Priya Verma",
+      "email": "priya.verma@example.com",
+      "role": "Product Designer",
+      "isActive": true,
+      "avatar": "https://pravatar.cc"
+    },
+    {
+      "id": 3,
+      "name": "Rohan Nair",
+      "email": "rohan.nair@example.com",
+      "role": "Backend Engineer",
+      "isActive": false,
+      "avatar": "https://pravatar.cc"
+    }
+  ],
+  "products": [
+    {
+      "id": 101,
+      "title": "Wireless Mechanical Keyboard",
+      "category": "Electronics",
+      "price": 89.99,
+      "inStock": true,
+      "rating": 4.7
+    },
+    {
+      "id": 102,
+      "title": "Ergonomic Desk Chair",
+      "category": "Furniture",
+      "price": 249.50,
+      "inStock": true,
+      "rating": 4.5
+    },
+    {
+      "id": 103,
+      "title": "USB-C Multiport Hub",
+      "category": "Accessories",
+      "price": 34.00,
+      "inStock": false,
+      "rating": 4.2
+    }
+  ],
+  "posts": [
+    {
+      "id": 1001,
+      "userId": 1,
+      "title": "Getting Started with Async/Await",
+      "body": "Modern JavaScript makes handling asynchronous operations clean and readable using async and await.",
+      "tags": ["javascript", "webdev", "async"]
+    },
+    {
+      "id": 1002,
+      "userId": 2,
+      "title": "UI Design Principles for Developers",
+      "body": "Consistent spacing, clear typography, and proper contrast can dramatically improve any application.",
+      "tags": ["design", "ui", "frontend"]
+    }
+  ]
+}
