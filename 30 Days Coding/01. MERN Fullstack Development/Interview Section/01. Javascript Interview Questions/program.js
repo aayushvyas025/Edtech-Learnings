@@ -1000,55 +1000,75 @@ document.addEventListener("DOMContentLoaded", () => {
   //   }
 
   //   getIssue() {
-  //     return this.issue; 
+  //     return this.issue;
   //   }
   // }
 
   // const magazine = new Magazine("Spider-man", "Marvel", 1990, "vol-1");
   // console.log(magazine);
 
-  // console.log(magazine.getBookAge()); 
-  // console.log(magazine.getIssue());  
+  // console.log(magazine.getBookAge());
+  // console.log(magazine.getIssue());
 
   /**
-   * ? Q 43.  Create an Object `person` with properties like name and age. Then create a new object `student` that inherits from `person` and has additional property `studentId`. Add a method to the `person` object and demonstrate that `student` also has access to it. 
+   * ? Q 43.  Create an Object `person` with properties like name and age. Then create a new object `student` that inherits from `person` and has additional property `studentId`. Add a method to the `person` object and demonstrate that `student` also has access to it.
    */
   //  const person = {
-  //   name:'Aayush Vyas', 
-  //   age:27, 
+  //   name:'Aayush Vyas',
+  //   age:27,
   //   getIntroduce:function() {
   //     return `Hello my name is ${this.name} and ${this.age} year old.`
   //   }
-  //  } 
-   
-   // Here we do prototypal inheritance  with dunder proto
+  //  }
+
+  // Here we do prototypal inheritance  with dunder proto
 
   //  const student = {
   //   studentId:2
   //  }
-   
-  //  student.__proto__ = person;  here we are using dunder proto 
 
-   // We can use Object.create() method also for prototypal inheritance  
-  // const student  = Object.create(person); 
-  // student.studentId = 12344; 
+  //  student.__proto__ = person;  here we are using dunder proto
+
+  // We can use Object.create() method also for prototypal inheritance
+  // const student  = Object.create(person);
+  // student.studentId = 12344;
   //  console.log(student.getIntroduce());
-  //  console.log(student);  
+  //  console.log(student);
 
   /**
-   * ? Q 44. Create a function that determines whether a number is oddish or evenish. A number is Oddish if the sum of all of its digits is odd, and a number is Oddish, return Oddish. Otherwise, return Evenish.  
+   * ? Q 44. Create a function that determines whether a number is oddish or evenish. A number is Oddish if the sum of all of its digits is odd, and a number is Oddish, return Oddish. Otherwise, return Evenish.
    */
 
-//   function checkSumEvenOrOdd(...numbers) {
-//     const sum = numbers.reduce((curVal, nextVal) => curVal + nextVal); 
-//     if(sum % 2 == 0) {
-//       return `Evenish: ${sum}`;
-//     }else {
-//       return `Oddish: ${sum}`; 
-//     }
-//   }
+  //   function checkSumEvenOrOdd(...numbers) {
+  //     const sum = numbers.reduce((curVal, nextVal) => curVal + nextVal);
+  //     if(sum % 2 == 0) {
+  //       return `Evenish: ${sum}`;
+  //     }else {
+  //       return `Oddish: ${sum}`;
+  //     }
+  //   }
 
-//  console.log(checkSumEvenOrOdd(1, 4, 8, 9 ,19, 20)); 
-//  console.log(checkSumEvenOrOdd(1, 2, 1)); 
-  
+  //  console.log(checkSumEvenOrOdd(1, 4, 8, 9 ,19, 20));
+  //  console.log(checkSumEvenOrOdd(1, 2, 1));
+
+  /**
+   * ? Q 44. Given a string, reverse all the words which have odd length. then length words are not changed.
+   */
+
+  // function reverseOddLengthStr(str) {
+  //   const wordStr = str.split(" ");
+
+  //   const result = wordStr.map((word) => {
+  //     if (word.length % 2 !== 0) {
+  //       return word.split("").reverse().join("");
+  //     }
+
+  //     return word;
+  //   });
+
+  //   return result.join(" ");
+  // }
+
+  // console.log(reverseOddLengthStr("One two four"));
+  // console.log(reverseOddLengthStr("Aayush"));
 });
