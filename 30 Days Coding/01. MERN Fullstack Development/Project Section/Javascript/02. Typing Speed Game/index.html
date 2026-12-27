@@ -6,41 +6,42 @@
     <title>Typing Speed Game</title>
     <link rel="stylesheet" href="style.css" />
   </head>
-  <div class="wrapper">
-    <input type="text" name="user-input" id="input" />
-    <div class="content-box">
-      <div id="typing-text">
-        Lorem ipsum dolor sit amet consectetur adipisicing elit. Deleniti
-        tempora autem accusantium vel labore exercitationem ullam officia
-        molestias, id quasi placeat asperiores ad excepturi nihil nobis
-        dignissimos nulla culpa in vitae praesentium hic modi doloremque animi
-        voluptatem! Nisi, suscipit ad quidem commodi beatae eveniet quisquam
-        illum ut ullam rerum ratione.
+  <body>
+    <h1>Typing Speed Game</h1>
+    <div class="wrapper">
+      <input type="text" name="user-input" id="input" />
+      <div class="content-box">
+        <div id="typing-text">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Deleniti
+          tempora autem accusantium vel labore exercitationem ullam officia
+          molestias, id quasi placeat asperiores ad excepturi nihil nobis
+          dignissimos nulla culpa in vitae praesentium hic modi doloremque animi
+          voluptatem! Nisi, suscipit ad quidem commodi beatae eveniet quisquam
+          illum ut ullam rerum ratione.
+        </div>
+        <div class="user-result">
+          <ul class="result-details">
+            <li class="result-display">
+              <p>Time Left:</p>
+              <span><b id="time">60</b>s</span>
+            </li>
+            <li class="result-display">
+              <p>Mistake:</p>
+              <span id="error">0</span>
+            </li>
+            <li class="result-display">
+              <p>WPM:</p>
+              <span id="wpm">0</span>
+            </li>
+            <li class="result-display">
+              <p>CPM:</p>
+              <span id="cpm">0</span>
+            </li>
+          </ul>
+          <button id="restart">Try Again</button>
+        </div>
       </div>
     </div>
-    <div class="user-result">
-      <ul class="result-details">
-        <li class="time">
-          <p>Time Left:</p>
-          <span><b>60</b>s</span>
-        </li>
-        <li class="mistake">
-          <p>Mistake:</p>
-          <span>0</span>
-        </li>
-        <li class="wordPerMin">
-          <p>WPM:</p>
-          <span>0</span>
-        </li>
-        <li class="countsPerMin">
-          <p>CPM:</p>
-          <span>0</span>
-        </li>
-      </ul>
-      <button>Try Again</button>
-    </div>
-  </div>
-  <body>
     <script src="program.js"></script>
   </body>
 </html>

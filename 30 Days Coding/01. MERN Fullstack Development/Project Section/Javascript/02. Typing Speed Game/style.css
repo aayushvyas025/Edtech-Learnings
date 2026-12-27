@@ -8,4 +8,86 @@ html {
   margin: 0;
   padding: 0;
   box-sizing: inherit;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+body {
+  width: 100%;
+  padding: 0 10px;
+  min-height: 100vh;
+  background-color: #e6a52b;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+h1 {
+  color: #fff;
+}
+
+.wrapper {
+  width: 80%;
+  padding: 20px;
+  background-color: #fff;
+  border: 1.5px outset #51505091;
+  border-radius: 10px;
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.4);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.wrapper .content-box {
+  padding: 13px 20px 0;
+  border-radius: 10px;
+  border: 1px solid #bfbfbf;
+}
+
+.content-box .user-result {
+  margin-top: 1rem;
+  padding: 12px 0;
+  border-top: 1px solid #bfbfbf;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-around;
+}
+
+.user-result .result-details {
+  flex-grow: 1;
+  display: flex;
+  justify-content: space-around;
+}
+
+.result-details .result-display {
+  padding: 5px;
+  list-style-type: none;
+  border-radius: 10px;
+  border: 1.8px dotted #bfbfbf;
+  display: flex;
+}
+
+.user-result button {
+  padding: 10px;
+  font-size: 0.9rem;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  outline: none;
+  background-color: #cd8f1c;
+  color: #fff;
+  transition: all ease-in-out 0.2s;
+}
+
+.user-result button:hover {
+  background-color: orange;
+}
+
+.user-result button:active {
+  transform: scale(0.97);
 }
