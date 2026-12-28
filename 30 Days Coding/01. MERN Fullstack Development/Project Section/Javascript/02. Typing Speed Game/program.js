@@ -30,12 +30,12 @@ document.addEventListener("DOMContentLoaded", () => {
   const countPerMin = document.getElementById("cpm");
   const reStartBtn = document.getElementById("restart");
 
+  let timerId = null;
   let timer = Number(totalTime.textContent);
-  let timeLeft = timer; 
-  let charIndex = 0; 
-  let mistakes = 0; 
-  let isTyping = false; 
-  
+  let timeLeft = timer;
+  let charIndex = 0;
+  let mistakes = 0;
+  let isTyping = false;
 
   function renderTypingParagraphs(paragraphs) {
     if (!paragraphs) return;
@@ -44,18 +44,26 @@ document.addEventListener("DOMContentLoaded", () => {
     for (const char of typingParagraphs[paraIndex]) {
       typingText.innerHTML += `<span>${char}</span>`;
     }
-     typingText.querySelector('span').classList.add('active-char');  
+    typingText.querySelector("span").classList.add("active-char");
   }
 
   renderTypingParagraphs(typingParagraphs);
 
-  // function startTimer() {
-  //   if (timer < 0) {
-  //     clearInterval(timerId);
-  //   }
-  //   timer--;
-  //   totalTime.textContent = timer;
-  // }
+  function initTyping() {
+    const characters = typingText.querySelectorAll("span");
+    const typedChar = textInput.value.charAt(charIndex);
+    if (charIndex < characters.length && timeLeft > 0) {
+      if (characters[charIndex].textContent === typedChar) {
+        characters[charIndex].classList.add("correct");
+        console.log('CORRECT')
+      } else {
+        mistakes++;
+        characters[charIndex].classList.add("incorrect");
+        console.log('INCORRECT')
+      }
+      charIndex++;
+    }
+  }
 
-  // const timerId = setInterval(startTimer, 1000);
+   textInput.addEventListener('input', initTyping)
 });
