@@ -48,6 +48,14 @@ h1 {
   border: 1px solid #bfbfbf;
 }
 
+.content-box #typing-text span {
+  position:relative
+}
+
+#typing-text span.active-char {
+  color:#e69a0d
+}
+
 .content-box .user-result {
   margin-top: 1rem;
   padding: 12px 0;
