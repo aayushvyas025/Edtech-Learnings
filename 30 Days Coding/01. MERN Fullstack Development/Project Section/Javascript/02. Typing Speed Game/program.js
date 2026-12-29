@@ -32,10 +32,43 @@ document.addEventListener("DOMContentLoaded", () => {
 
   let timerId = null;
   let timer = Number(totalTime.textContent);
-  let timeLeft = timer;
   let charIndex = 0;
   let mistakes = 0;
   let isTyping = false;
+
+  function renderWPM() {
+    const timeTaken = (60 - timer) / 60;
+
+    if (timeTaken === 0) return;
+
+    const correctChars = charIndex - mistakes;
+
+    const wpm = Math.round(correctChars / 5 / timeTaken);
+
+    wordsPerMin.textContent = String(wpm);
+  }
+
+  function renderCPM() {
+    const timeTaken = (60 - timer) / 60;
+
+    if (timeTaken === 0) return;
+    const correctChars = charIndex - mistakes;
+
+    const cpm = Math.round(correctChars / timeTaken);
+
+    countPerMin.textContent = String(cpm);
+  }
+
+  function initTime() {
+    if (timer > 0) {
+      timer--;
+      totalTime.textContent = String(timer);
+      renderWPM();
+      renderCPM();
+    } else {
+      clearInterval(timerId);
+    }
+  }
 
   function renderTypingParagraphs(paragraphs) {
     if (!paragraphs) return;
@@ -44,6 +77,7 @@ document.addEventListener("DOMContentLoaded", () => {
     for (const char of typingParagraphs[paraIndex]) {
       typingText.innerHTML += `<span>${char}</span>`;
     }
+
     typingText.querySelector("span").classList.add("active-char");
   }
 
@@ -52,18 +86,31 @@ document.addEventListener("DOMContentLoaded", () => {
   function initTyping() {
     const characters = typingText.querySelectorAll("span");
     const typedChar = textInput.value.charAt(charIndex);
-    if (charIndex < characters.length && timeLeft > 0) {
+    if (charIndex < characters.length && timer > 0) {
+      if (!isTyping) {
+        timerId = setInterval(initTime, 1000);
+        isTyping = true;
+      }
+
       if (characters[charIndex].textContent === typedChar) {
         characters[charIndex].classList.add("correct");
-        console.log('CORRECT')
       } else {
         mistakes++;
         characters[charIndex].classList.add("incorrect");
-        console.log('INCORRECT')
       }
       charIndex++;
+      if (charIndex < characters.length) {
+        characters[charIndex].classList.add("active-char");
+      }
+      charError.textContent = String(mistakes);
     }
   }
 
-   textInput.addEventListener('input', initTyping)
+  textInput.addEventListener("input", initTyping);
+  typingText.addEventListener("click", () => {
+    textInput.focus();
+  });
+  document.addEventListener("keydown", () => {
+    textInput.focus();
+  });
 });
