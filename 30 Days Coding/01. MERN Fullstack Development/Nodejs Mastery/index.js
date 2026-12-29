@@ -1,5 +1,6 @@
 const mathOperation = require('./src/04. Working with local modules in nodejs/commonjs modules/mathOperations'); 
 const multipleExportObj = require('./src/04. Working with local modules in nodejs/commonjs modules/multiData'); 
+const operations = require('./src/04. Working with local modules in nodejs/commonjs modules/exportsRef'); 
 /**
  * ?  In common js if we need to import any type of module 
  */
@@ -21,4 +22,9 @@ console.log('USER-INFO: ', userInfo)
 
 const greetingMethod = multipleExportObj.greetingMethod; 
 greetingMethod.sayHello(); 
-greetingMethod.sayThanks(); 
+greetingMethod.sayThanks();  
+
+const squareResult = operations.square(15); 
+console.log(squareResult); // Output: 225 
+const cubeResult = operations.cube(15);
+console.log(cubeResult); // Output: 3375  
