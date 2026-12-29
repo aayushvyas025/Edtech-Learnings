@@ -106,6 +106,15 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   }
 
+  function restart() {
+    clearInterval(timerId); 
+    charError.textContent = 0; 
+    wordsPerMin.textContent = 0;
+    countPerMin.textContent = 0;
+    renderTypingParagraphs(typingParagraphs);
+    totalTime.textContent = String(60); 
+  }
+
   textInput.addEventListener("input", initTyping);
   typingText.addEventListener("click", () => {
     textInput.focus();
@@ -113,4 +122,5 @@ document.addEventListener("DOMContentLoaded", () => {
   document.addEventListener("keydown", () => {
     textInput.focus();
   });
+  reStartBtn.addEventListener("click", restart);
 });
