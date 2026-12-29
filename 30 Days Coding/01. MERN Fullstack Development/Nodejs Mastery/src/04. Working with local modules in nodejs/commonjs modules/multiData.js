@@ -10,3 +10,13 @@ module.exports.userInfo = {
     email:'aayush25vyas@gmail.com'
 }
 
+module.exports.greetingMethod = {
+    sayHello:() => {
+        console.log('Hello to Everyone from Nodejs'); 
+    }, 
+    sayThanks:() => {
+        console.log('Thanks to Choose Nodejs'); 
+    }
+
+}
+

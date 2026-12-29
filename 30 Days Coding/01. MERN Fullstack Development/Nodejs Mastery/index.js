@@ -17,4 +17,8 @@ console.log(multipleExportObj);
 
 const {superHeroes, userInfo} = multipleExportObj; 
 console.log('SUPER-HEROES: ', superHeroes); 
-console.log('USER-INFO: ', userInfo)
+console.log('USER-INFO: ', userInfo) 
+
+const greetingMethod = multipleExportObj.greetingMethod; 
+greetingMethod.sayHello(); 
+greetingMethod.sayThanks(); 
